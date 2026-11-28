@@ -1,0 +1,41 @@
+import logging
+from contextlib import asynccontextmanager
+
+from fastapi import APIRouter, FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+from app.api import admin, analysis, auth, companies, connectors, dashboard, feedbacks, imports
+from app.core.config import settings
+from app.core.db import Base, SessionLocal, engine
+from app.services.common import ensure_superadmin, seed_reference_data, sync_model_versions
+
+logging.basicConfig(level=logging.INFO)
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    # En production on utilise Alembic (`alembic upgrade head`). create_all reste un filet de sécurité pour le dev / les tests.
+    Base.metadata.create_all(engine)
+    db = SessionLocal()
+    try:
+        seed_reference_data(db)
+        ensure_superadmin(db)
+        sync_model_versions(db)
+    finally:
+        db.close()
+    yield
+
+
+app = FastAPI(title="VoC Insight Morocco API", version="1.0.0", lifespan=lifespan,
+              description="Plateforme multi-entreprises d'analyse Voice of Customer (Darija, Arabizi, arabe, français, anglais).")
+app.add_middleware(CORSMiddleware, allow_origins=[o.strip() for o in settings.CORS_ORIGINS.split(",")], allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
+
+api = APIRouter(prefix="/api/v1")
+for r in (auth.router, companies.router, imports.router, feedbacks.router, dashboard.router, analysis.router, connectors.router, admin.router):
+    api.include_router(r)
+app.include_router(api)
+
+
+@app.get("/health", tags=["system"])
+def health():
+    return {"status": "ok"}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+uploads/
+*.db
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+backend/app/nlp/weights/*/*
+!backend/app/nlp/weights/*/.gitkeep
+models/*/*
+!models/*/.gitkeep

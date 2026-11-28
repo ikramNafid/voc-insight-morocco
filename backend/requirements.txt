@@ -1,0 +1,24 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+sqlalchemy>=2.0
+alembic>=1.13
+psycopg2-binary>=2.9
+pydantic>=2.6
+pydantic-settings>=2.2
+email-validator>=2.1
+python-multipart>=0.0.9
+PyJWT>=2.8
+bcrypt>=4.1
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1
+pdfplumber>=0.11
+python-docx>=1.1
+scikit-learn>=1.4
+httpx>=0.27
+pytest>=8.0
+# Optionnels (poids entraînés / OCR) : voir docs/NLP.md
+# torch
+# transformers
+# pytesseract
+reportlab>=4.0  # génération de PDF de test (pytest)
