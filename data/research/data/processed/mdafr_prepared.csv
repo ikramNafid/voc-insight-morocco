@@ -1,0 +1,601 @@
+﻿id,text,sentiment,language,dialect,script,source,original_label,annotation_status
+MDAFR_00001,ماكينة عجباتني كاتحيد شعر من الجدر ومكاتخليش لاطراس,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00002,واعرة كاتشد الشارج لمدة طويلة وساهلة فالخدمة ديالها,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00003,زوينة وصغيرة ومطيورة كيما كايقولو هههه، فلوسها حلال زوينة وعملية شكرا لكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00004,عاد جابوهاليا التوصيل كان فالمستوى والمنتوج وصلني كيما شفتو وعملي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00005,👌🏻 رهييييب حرفياً انصح فيه,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00006,طلبت واحد قبل يومين وصلي اليوم تماما متل ماشفت بالإعلان ، يعطيكم العافية 😍,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00007,يعطيكم العافية وصلني المنتج وجربته يعمل بشكل. جيد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00008,منتج جيد شكرا لكم وصلني في مدة يوم من الطلب شكرا لكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00009,شكرا بزاف راني فرحانة والله على هاد المنتج الله اجازيكم بخير,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00010,شريت هاد المنتج الزوجة ديالي كانو رجليها فيهم الشعر صغير ملقاتش ليه الحل باش متلاش ينمو حتى خديت هاد المنتج والله ارحم ليكم الوالدين,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00011,كان الشعر ديال البط ديالي دايما معدبني والحمد الله لقيت هاد المنتج عندكم وخديتو ودبا راني مهنية شكرا مرة أخرى,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00012,مبقيتش كنمشي عند الكوافورة منين شريت هاد hair dryer,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00013,الله اعطيكم الصحة على التوصيل السريع كنت محتاجاه بسرعة شكرا مرة أخرى,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00014,شكرا بزاف وفر ليا بزاف ديال الوقت,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00015,شريت هاد المنتج لزوجة ديالي راه الشعر ديالها ولا غاية فالروعة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00016,بصراحة احسن هدية شريت لي راسي وراجلي في هاد الشهر,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00017,منتج جيد شكرا لكم وصلني في مدة يوم من الطلب شكرا لكم صراحة التعامل زوين,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00018,طلبت واحد البارح وصلني اليوم صراحة المنتج كيف ماشفت بالإعلان ، يعطيكم العافية 😍,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00019,اشكركم على المصداقيه وعلى حسن التعامل,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00020,كنت من حمل نشوف فراسي فالمرايا حتى شريت هاد المنتج شكرا بزاف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00021,جربتو زوين بزاف معندي منقول,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00022,شكرا بزاف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00023,الله اعطيكم الصحة منتج رائع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00024,معندي منقول الله ارحم ليكم الوالدين,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00025,التوصيل كان سريع متوقعتوش الله اعطيكم الخير,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00026,منتج زوين بزاف شكرا راه الصديقات ديولي بغاوه,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00027,من نهار جربتو مدازت شهرين الشعر متلاش كينوض نهائهيا شكرا بزاف ليكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00028,شكرا بزاف راني فرحانة والله على هاد المنتج الله اجازيكم بخير,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00029,شريت هاد المنتج الزوجة ديالي كانو رجليها فيهم الشعر صغير ملقاتش ليه الحل باش متلاش ينمو حتى خديت هاد المنتج والله ارحم ليكم الوالدين,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00030,كان الشعر ديال البط ديالي دايما معدبني والحمد الله لقيت هاد المنتج عندكم وخديتو ودبا راني مهنية شكرا مرة أخرى,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00031,طلبت واحد قبل يوم وصلي اليوم تماما كيف ما شفت بالإعلان 😍,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00032,احسن هدية تقدر تشريها في رمضان لي راسك ولي عزيز عليك,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00033,صراحة كنت كنقول مغادي ينفعني في والو ولكن غير جربتو حسيت بالفرق,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00034,منتج جيد شكرا لكم وصلني في مدة يوم من الطلب شكرا لكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00035,مزيونة وخا تمنيت لو كان الحجم ديالها كبر,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00036,عصارة واعرة هناتني من لعصير بيدي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00037,رائعة كنصحكم بها لجميع المناسبات بحال رمضان,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00038,عملية وسهلة في الاستعمال٠ شكرا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00039,طلبت واحد قبل يومين وصلي اليوم تماما متل ماشفت بالإعلان ، يعطيكم العافية,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00040,يعطيكم العافية وصلني المنتج وجربته يعمل بشكل. جيد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00041,منتج جيد شكرا لكم وصلني في مدة يوم من الطلب شكرا لكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00042,انصح بالشراء مطابق للوصف و الثمن جد مناسب,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00043,المنتج مطابق للوصف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00044,أكتر ما يعجبني هو التعامل الاحترافي و اللطيف لفريق هدا الموقع، و أيضا التوصيل السريع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00045,يعمل جيدا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00046,المنتج جربتو عجبني بزاف بحال اللي فالتصاور بالظبط,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00047,ماكنتش متوقع المنتج بهاد الجودة شكرا لكم بزاف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00048,وصلني المنتج البارح جربتو صراحة من افضل المنتجات اللي جربت فحياتي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00049,اليوما وصلني المنتج صراحة واعر لا من ناحية الشكل ولا الفعالية ديالو و الحاجة لي عجباتني كتر انو خفيف نقدر نهزو معايا فينما مشيت,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00050,شكرا مرة أخرى على هاد المنتج الله يعطيكم الخير راه غاية في الروعة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00051,منتج رائع الله ارحم ليكم الواليدين مرة أخرى وخصوصا التوصيل كان سريع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00052,منتج داوي على راسو كنصح بيه البنات خصوصا حيتاش عارفة قيمتو مزيان,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00053,رجلية ولاو كيحمقو راجلي براسو سولني أشنو درتي رجليك حتى ولاو هك شكرا مرة اخرى,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00054,صراحة زوينة نفعاتني بزاف، ديما العصير.,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00055,شكرا بزاف، العصارة خدامة مزيان,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00056,مكاين غاعصر هههه شكرا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00057,جربتها خدامة كتعصر مزيان,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00058,تجربتي مع عصارة الفراكه المحمولة كانت ممتازة. سهلة الاستخدام وخفيفة الوزن، وكانت رفيقة رائعة خلال رحلتي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00059,لا يمكنني التحدث بكلمات كافية عن مدى إعجابي بعصارة الفواكه هده وبتقنيتها الفريدة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00060,لقد كنت أستخدم المنتج مند شهور و هو أفضل جهاز تشديب استخدمته على الاطلاق. إنه لطيف و دقيق، ولا يسبب أي تهييج. أوصي بشدة بهدا المنتج لأي شخص يريد جهار تشديب شخصي موثوق و عالي الجودة.,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00061,استخدمت الكثير من اجهزة التشديب الشخصية على مر السنين، لكن هدا المنتج هو إلى حد بعيد أفضل جهاز استخدمته على الاطلاق. إنه دقيق للغاية و سهل الاستخدام. أنا سعيد للغاية لأنني وجدت هذا المنتج!,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00062,إنه لطيف و دقيق و سهل الاستخدام. ابدو دائما متألقا، تماما كما لو كنت في صالون لتصفيف الشعر.,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00063,أحسن حاجة جربت حتال ديا كتحيد ليا الزغب بزربة وكتخلي الجلدة رطبة و أهم حا مكتقصحش وليت ديما هازها معايا ف صاكي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00064,لا واعرة الصراحة الشعر كيطير بتدويزة وحدة وماكتجرح ما والو ماشي بحال الموس وحتا الشارج ديالها كيشد ليا مدة طويلة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00065,وليت كنحسن ف 3 دقايق بلا ماء بلا والو بحكم العمل ديالي خاص نكون ديما محسن نفعاتني بزاف تبارك الله عليكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00066,السلام عليكم ورحمة الله وبركاته لقد توصلت بمنتوجكم حقا أعجبني، وما زاد اعجابي طريقة استقبالكم للمكالمات وكذا الخدمة السريعة شكرا.,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00067,المنتج جيد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00068,توصلت بالمنتوج ديالكم بصراحة عجبني بزاف... نتمنى نتقدى من عندكم مرة أخرى شي منتوج أخر... شكرا لكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00069,هي الة عملية، توفر الوقت و الجهد. ذات جودة عالية و سهلة الاستعمال.,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00070,منتوج رائع و ممتاز اشتريت ٢ جربوه ولن تندموا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00071,شكرا لكم على حدة المنتج الرائع صراحتا جودة ممتازة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00072,شكرا عاد وصلوني ليوما مزيونين، انا غادي ندوز عندكم كوموند اخرا لخطيبي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00073,صراحة واعرين بزاف ايتوب عليكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00074,خديت زوج منهم وعرين وحتى شارج كيشدوه مزيان شكرا لكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00075,خديت هاد المكينة لمناطق الحساسة صراحة أحسن آلة للحلاقة هي هادي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00076,أخيرا لقيت المكينة لي هناتني من الرازوار كتحلق بيها الوجه والنيف والمناطق الحساسة كل شفرة كنحلق بيها بلاصة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00077,بحال هاد الناس هوما لي كيخليوك تشري من الأنترنيت ، تعامل فالمستوى الله يسر ليكوم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00078,هادي هيا تاني مرة أنشري من عند هاد الناس التعامل ديالهوم زوين و حتا الضمانات عندهم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00079,خطيرة هاد الماكينة حبيتها 😍😍,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00080,كنت كنعاني مع لاسيغ هادي رحمة ومكتزرقش عيييت منقلب على اوريجينال ديالها يله لقيتها هنا شكرا بزاف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00081,انا خديتها اختي اه مكديرش بحال لاسيغ وزغب مكاينوضش دغيا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00082,صراحة زوينة كنديها معايا لخدمة ساهلة اي زغبة كتبان ليا كنحيدها ههه,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00083,صراحة هادي حسن من طوندوز ولا لموس,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00084,راني جربتها خدماتلي مزيان امكتخليش الحمورية,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00085,لخدمة ديالها مزيانة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00086,شكرا على التوصيل,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00087,شكرا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00088,عجباتني دغيا كتحيد شعر فلبلاصة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00089,من مور ما استعملت هاد لباك ديال كابيلا لي تلقاني ولا تيسولني اش درتي لشعرك حيث راه فوقت قصير خلا شعري قوي بزاف والخلفة شعر بدات تتوض من جديد، وتا ليخلي واحد لمعان خطيير وبلا ماندويو على الربحة الزوينة لي تتيخلي فالشعر.,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00090,صراحة هاد لباك ديال كابيلا استعملتو ديا شهر وصراحة النتيجة بدات تنبان ، شعري مابقاش تيطيح ليا كيف كان بلعكس ولا قوي اكثر ، وولا شعري ديما فيه ريحة زوينة، وحتا من صحباتي لي جربوه تصدمو بشعرهم كيفاش ولا قوي...,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00091,انا راه مع الفولار وليت تنعاني دبصح مع شعري حيث ديما تبطيح ليا جربت هاد لباك ديال كابيلا وداومت عليه دازت تقريبا شهر تصدمت مشعري بعدا حيد ليا القشرة نهاااتيا وولا شعري قوي ومابقاش كيطيح ليا كيف كان صراحة نصحكم به وداومو عليه.,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00092,كنت كنشوف صاحبتي ديما يديها بلا شعر وكنسولها كتقول لي انا مكا دیرا تا مشيت معها الدار وبان ليا عندها معا المكياج قلبت عليه فالانستقرام و خديتو راه بزاف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00093,كنت كنلقا مشكل فشعر تحت البطان حيث لسيغ كيدير ليا الحساسية. لحمد لله هذا هناني منو ومكينبت علي شهرين شكرا ليكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00094,الصراحة ف الأول كنت خايف من الفعالية ديال هذه السماعات، ولكنها فاجأتني بشكل إيجابي. البطارية تدوم طويلاً، أحسن حاجة ف الجرا و لاصال.,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00095,توصلت بيهم فقل من 48 ساعة ، الساعة والسماعة مزيانين والثمن تا هوا ...شكرا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00096,السلام جاو فوقيتة مناسبة ...هدية لولدي فرح بيهم بزاف 👍,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00097,منتوجين كما في الوصف والي تعجبت منوا سرعة التوصيل,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00098,اول سماعة اتركها في ادني لمدة طويلة مريحة و صوتها فخم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00099,سماعة فخمة ما شاء الله,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00100,الماكينة زوينة و ساهلة هناتني من تمارة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00101,وصلتني لاكوموند في يومين سيرفيس زوين شكراا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00102,شكرا على سرهة التوصيل زوينة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00103,الله شحال غزالة حسن بزاف من الحكاكة كتسهل الخدمة وكتقتاصد فالوقت,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00104,كفما شفتها كيفما وصلتني وخدما نقيا شكرا بزاف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00105,جربتها خفيفة وكتعصر دغيا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00106,صوتها جميل وعازل للضوضاء,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00107,اشتريت هذا الخلاط من فيليبس وقد حاز على اعجاب جميع افراد الاسرة لسهوله استعماله وقوة محركه وميزاته الاخرى التي تختلف عن باقي الخلاطات المعتادة فهو يحتوي على عدة برامج لخفق المكسرات والثلج والعصائر والخضار وبرنامج لخفق الكيك كل على حده ، يمكننا اختيار البرنامج اللازم من الشاشة بعد وضع المواد المراد خفقها داخل الابريق المتين ذو السعة الواسعه وهناك ايضا امكانيه لتصفية العصائر اذا اردنا الحصول على عصير صافي خال من اللب يمكننا قلب الابريق بعد العصر للتصفيه والحصول على عصير صافي ويمكن طبعا استعمال الابريق بدون المصفاة حسب نوع العصير المحضر … انصح الجميع بهذا الخلاط لقد سهل علي الكثير من اعمال المطبخ .. شكرا فيليبس,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00108,حصلت على المنتج اكتر من شهر وانا سعيدة جدا بالخلاط الخلاط نوعية عالية جدا وقوي جدا جدا لطحن الثلج وعمل الكوكتيل والعصائر ووجود الحنفية جعل المنتج أسهل خاصة مع وجود الاطفال لصب العصير مباشرة من الخلاط ، المنتج شكله جميل ومميز وممتاز لعمل كل أنواع العصير والكوكتيلات,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00109,حصلت على هذا الخلاط من شهر، استخدمه تقريبا يوم بعد يوم وخاصة ان اولادي يفضلون شرب العصائر الطبيعية، له مميزات اقوى من اي خلاط استخدمته من قبل ولم اندم على شرائه,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00110,اشتريت هذا المنتج منذ شهر و جدا يعيدة بهذه التجربة لانه فعلا منتج رائع و سهل,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00111,لي خدا هادي عمرو يفكر يشري مولينيكس الجودة و الإتقان,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00112,هناتني من تمارا ديال طياب صراحة زوينة بزف او سهلا ف غسيل,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00113,شكرا بزاف صراحة نفعني,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00114,عواشر مبروك صراحة هاد Heater زوين بزف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00115,الله يعطيكم الصحة هاد العصارة هناتني من العصير فرمضان سريعة جدا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00116,هاذي 11 يوم ونا كنخدم بيهم او باقي فيهم شارج شكرا جزيلا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00117,كل ليلة كندير الرقية الشرعية او كنعس عليها فلوسها حلال,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00118,صراحة معندي منقول تبارك الله عليكم التوصيل فالوقت و الجودة مزيانة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00119,ماعندي منقول تبارك الله عليكم هميزة والجودة مزيانة مقارنة مع الثمن,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00120,انا كيعجبني نسمع للموسيقى و جربت بزاف ديال السماعات و صراحة هادو احسن سماعات جربت فحياتي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00121,دوزت بيهم الصيف كامل و مزال مخسروش صراحة صدموني، دبا كومونديت لختي بحالهم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00122,الصوت واضح و مكيضروش فالودنين وحتى الشكل زوين كاع صحاباتي قالو ليا منين شريتيهم شكرا ليكم بزاااف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00123,صراحة تهنيت من ليزيات ملي شريت هادو الصوت فيهم مزيان حتا فاش تاندوي ابيل كيسمعوني مزيان شكرا لكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00124,كنت كنتسنا ايخسرو دغيا حيت رخاص ساعا صدموني، انا يالاه شريت لراجلي بحالهم، تبارك الله عليكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00125,معندي منقول تبارك الله عليكم كملو هكا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00126,سيرفيس واعر وكتعطيو الوقت للكليان صراحة... شكرا لكم مرة أخرى,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00127,انا وصلاتني، صراحة واعرة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00128,انا خديتها زوينة بزاف مغاتندموش عليها,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00129,طوب صراحة خديت جوج وحدة ليا و تانيا لماما صدقات واعرة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00130,والله حتى واعر انا شريتو من عندهم و عجبني واعر والله,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00131,سلام عليكم منتوج ممتاز يفي بالغرض شكرا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00132,شريتو من لعام لي فات و مزال خدام ليا مزيان ودبا كومونديت لجارتنا بحالو,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00133,تبارك الله عليكم منتج واااعر كنصحكم شتريوه,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00134,هاهوا يالاه وصلني دبا، الله يعطيكم الصحة، لا من ناحية الجودة ولا من ناحية التوصيل,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00135,ماشاء الله جربتو زوين كيما الفيديو,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00136,صراحة لكاليتي زوينة وحتا سيرفيس مزيان شكرا بزاف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00137,صراحة كيفما طلبتو وصلني,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00138,شكرا ليكوم عاد وصلاتني كوموند دبا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00139,تستاهل الصراحة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00140,زوينة بزاف و التوصيل فالوقت شكرا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00141,الله يعطيكم الصحة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00142,شكرا المغرب الملكي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00143,خلاط واعر صراحة ياله خديتو خدام مزيان تبارك الله عليكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00144,كا يعصر مزيان و ختاصر عليا وقت بزااف كنصحكم به,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00145,خديتو زوين بزاف و توصلت به في أقل من 48 ساعة شكرا ناس كيتعاملو مزيان,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00146,كنوجد بيه الماكلة لولدي صغير مكاتكمل حتى دقيقة كولشي كايوجد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00147,منتوج رائع ، وكايختاصر الوقت من بين أحسن المنتوجات عندكم.... شكرا لكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00148,روعة ما بقيتش كانستغنى عليه فالمطبخ ديالي و التوصيل مجااانييي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00149,frying pan زوينة و عملية تقدر تستعملها فأي وقت ويكفي موقد واحد باش طيب الوجبة ديالك شكرا لكم على هاد المنتج الأكثر من راائع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00150,أول مرة كندير حلوة في البيت وطلعت روعة بفضل هالآلة صراحة واعرة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00151,هاد المنتوج كيحرق بزاف و ماكيحيدشي الشعر الصغير، حتى التمن غالي مقارنة مع الجودة ديالو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00152,كيتعطلو ب التوصيل دهاد المنتوج، طلبتو و ماتوصلت بيه تادازت 2 سيمانات,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00153,من أسوأ المنتوجات لي جربت غير فعالة بالمرة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00154,منتوج فاشل لا علاقة بالثمن دغيا تهرس,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00155,هاد المنتج ما كانصحش بيه حيت ما كاينش rapport qualité prix الثمن غالي مقارنة مع الكاليطي ديال داك البلاستيك,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00156,هاد البرودوي لي شراه غادي غير يضيع فلوسو حيتاش ماكاينش فرق بينو و بين الغازواغ زائد ماكايحيدش الزغبة من الجذر دونك ما كانصحش بيه,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00157,هد المنتوج عيان مقارنة بتمنو الغالي. وزائد مكيحيدش الشعر من الجدر بلا مضيعو فلوسكم,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00158,مكتعصرش مزيان وكتبغي تستهدم ليمونة صغيرة ايوا والليمون الكبير كيف غادي نعصروه، ومرة مرة كدير واحد الصوت بحالا غتخسر,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00159,البنات مكنصحكمش بيه راه مكيحيدش زغب مزيان و كيقصح,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00160,شريتها و جابوها ليا مهرسة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00161,اش هاد المنتج ؟؟،قولبتوني الله ياخد فيكم الحق,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00162,هاد المنتج خايب ، ماشي كيف الصور و الوصف,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00163,يوماين باش وصلني جواب ، و بعد ما طلبت المنتج ما وصلش فالوقت المحدد,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00164,ها د المنتج خديتو على أساس الكثافة ديال الشعر كتنقص مع الإستعمال ديالو ب 80% و بالضبط من بعد 6 أو 7 ديال الحصص. انا استعملتو مدة عام اكتر من 10 ديال المرات و حتى حاجة ما تبدلات من غير أن الزغبات رقاقو شوية و لكن مازالين كاينين. إلى يومنا هاذا مازالا كنستعمل إبيلاطور العادي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00165,خديت هاد المنتج على أساس غدي يوصلني من مور 5 أيام، دازت 8 أيام و ما وصلني والو… تاندخل ل سيت نقلب على شي نمرة ديال خدمة العملاء و لكن ما كاينة حتى نمرة… تنعمر واحد الفوغموليغ ديال ريكلاماسيون تيوصلني إيميل تيقولو لي باللي حلو ليتيج فاش يبحتو فين وصل المنتوج و أنا دابا بغيت غير يرجعو لي فلوسي، ما بقيتش باغا المنتج و اكن ما كاين معامن تهدر!!!,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00166,هاد المنتوج غير خسران ديال الفلوس و صافي، مكينقيش بمرة و كيخلي الجدورا باينين بزاف و كيولي الزغب كينوض دغيا و بفورما كفس و حرش ، آخر مرا خديتو دغيا خسر ليا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00167,ما كانصح حتا واحد اشري هاد المنتوج، حيت النتيجة ناقصة بزاف، ؤ دغيا كيخسر، لكاليتي والو و حتا العصير ليمون عامر بطروفة غلاض ماكيخرجش خفيف,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00168,منين نبدا؟ أول حاجة الشكل اللي فالاشهار لا علاقة بشنو تيوصلك، تتلقى الماكينة مصاوبة من پلاستيك رخيص وعيان وخفيفة تما تتحس بالتقوليبة د بصح حيتاش تتعرف باللي مفيها تا شي خاصية من ذاكشي اللي مذكور فالموقع. هاذشي بلا منهضرو عل التعطيلة فالتوصيل، 10 أيام! تقول جاية من نواكشوط ! الشفرات تاعها ماشي ماضيين وحافيين والباتري تاعها متيكملش تا نص ساعة مقادة هاذشي كامل فكوم والحكة اللي تتجيك من بعدها كوم ثاني متنصحش تا شي حد بيها، غالية على والو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00169,فيها غا سرعة وحدة ديال العصير وبزافت الوقت تتوحل ليا فوسط العصير وتيخصني نكمل بيدي، شي مدرناه بهاذ الحساب ومن الفوق واخا تنقيها تتقشر الپلاستيك اللي وسطها وتيخلي ريحة مهياش اللي خايف على صحتو وراحتو يبعد من هاذ المنتج غا نصبة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00170,هاد المنتج ماتيحيدش الشعر مزيان و حتى إدا حيدو كيولي ينوض حرش و الحبوب و مقارنة مع التمن ديالو مايستاهلش,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00171,هاد المنتج غي ضياع الفلوس ماكيعصرش مزيان لو كان تعصر بيدك يخرج أحسن، ندمت لاش شريتو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00172,هاد لبرودوي كينوض لحبوب وملي جربتو دار ليا الحساسية فجلد ديالي و دار ليا بحال التهاب موافقنيش كاع و بالنسبة لسيرفيس كان عيان حيتاش موصلنيش دغيا و بقيت كنتسنا 20 يوم,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00173,هاد الماكينة كنت كنشوفها فالاشهار وقلت نشريها وملي خديتها فلول كانت مزيانة من بعد مبقاتش كتعصر مزيان وكيبقا داكشي عاقد وكيجيش عصير زوين,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00174,انا مراضياش على هاد المنتج حيت مخدامش مزيان مكيستاهلش هاد الثمن، مكنصحكمش تشريوه,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00175,معجباتنيش لكاليتي ديال لبرودوي و عاد تعطلو باش يوصلره ليا و الثمن غالي مقارنة بلكاليتي ديالو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00176,هاذ المنتج مكنصح بيه حتا وحدة، فايتلي جربتو او ندمت مكيحيدش الشعر مزيان خاصة الشعيرات الصغار و عااد كينود الحبوب ورا الاستعمال ديالو.,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00177,هاد المنتج فالحقيقة ماشي بحال الصورة ، صدق صغير بزاف,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00178,هاد المنتج مكيشدش لا شارج موفيز أفير رجعو ليا فلوسي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00179,هاد المنتج كيخدم بالحجرة و مكتجيش معاه و ملقيتهاش فالحانوت ، تخربيقة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00180,هاد المنتج فيه واحد الريحة لا تطاق,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00181,هاد الماكينة ديال الحسانة ضعيفة و كاتكوانسا ايلا كان شعر بزاف,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00182,ما نصحكومش تاخدو هاد العصارة حيتاش جودة التصفية ناقصا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00183,هادا المنتج كيهرس الزغبة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00184,هاد المنتج ضروري غيتكب منو العصير كان خاصو فتحة أكثر ذكاء,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00185,هاد المنتوج كايبان عملي، ولاكن كايدشرجا دغيا ف 15 دقايق، كيخصو وقت طويل باش يتشارجا. فعوض مايحيد الزغبة من الجدر غير كايهرسها ، اذن ماستفدت تاحجا. الشيئ لي سبب ليا فلتهاب جلدي.,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00186,مكنصحش بيه كينوض الزغبة قاصحة من بعد,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00187,3 سيمانات باش توصلني و فلخر خسرات دغيا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00188,هاد المنتج حالتو هاد ثمن كامل على قبل ماكينة مكدوز لك حتى تحسينة وحدة بلا متقادا لشرج منتوج فاشل,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00189,هاد المنتج افشل ماكينة شفت فحياتي فيها غا الصداع و بلا فايده نص ليمونة خصك تكمل العصر ديالها بيديك,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00190,هاد المنتج ماعجباتنيش الجودة ديالو مقارنة مع الثمن، و ماكايحايد والو زائد التعامل كان ناقص بزاف ملي بغيت نشري المنتج 🙂,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00191,هاد الآلة ماكاتعصرش الليمون مزيان كيفما كان في الإشهار، و الاستعمال ديالها ماشي عملي حيت المنتج كبير بزاف و كاياخد مساحة في الكوزينة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00192,‏هذا المنتج تعطل باش وصل بقيت كنتسنا بزاف فلخر لكاليتي ناقصة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00193,هاد المنتج جربتوا مكينفع ف الزغب ما تاحاجة منصحكومش بيه,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00194,هاد لاماشين عيانة شريتها مكطحنش مزيان 👎🏻,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00195,هاد المنتج ماكيديرش خدمتو وغير ضيعت فيه فلوسي، ماكيحيد حتى شعرة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00196,ماكنصحش بهاد المنتج كخسر دغيا غير اضيعو فلوسكم مازوينش,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00197,هذا المنتج ماشي في المستوى ناقص بزاف تقدري تزيدي شوية لفلوس و تاخذي احسن,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00198,خديتو صراحة مزوينش كيخلي ليا الجلدة حرشة و مكيحيدش زغب مزيان,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00199,هادي خديتها حالتها مكتعصرش مزيان,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00200,من غير التوصيل لي عندهم حالتو، راه مكتحيدش زغب كيما قالو و كتهرس الزغبة كتحايدو دبا كينوض البارح,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00201,مكاتعصرش مزيان و كضيع ليمونة يعني كيخص تكمل ب يديك و حتا دوك لخويطات كيصدقو هابطين مع العصير,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00202,خوتي متشريوش هادا دغيا كيديشارجا وكيجيش معا شارجور,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00203,سلام انا شريت هدا خدم ليا نهار اللول مزيان من موراها ولا كيتبلوكا ليا و مبقاش كيعصر ليا مزيان و كيضيع بزاف ديال ليمون,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00204,المنتج ما كي زيرش على الليمون مزيان فاش كا تحطو لداخل من حيث انه خاسك تبقا تحلو باش تورك على نص الليمونة باش يتعصر كامل,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00205,هاد المنتوج كي بدا يجرح من بعد ما كا نبدا الإبيلاج بشي 10 دقايق و كي خلي شويا ديال زغب خارج من جدر,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00206,عن تجربتي الشخصية لا انصحكم نهائيا بشراء هذا الجهاز غير فعال و لا ينزع الشعر من الجذور مضيعة للمال و للوقت,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00207,يجب تحسين جودة هدا المنتج يتكسر بسهولة و يجب تحسين ايضا المعاملة مع الزبون كيف يعقل تأخير توصيل الطلبية اكتر من اسبوع,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00208,هاد لبرودوي خايب مكايحيد والو كمنصح حتا واحد ياخدو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00209,هاد لماكينة مكتعصرش مزيان و كاتبلوكا، البوطونات ديالها مشادينش فراسهم بحالا غادي يطيرو وخاص تبقا توزك بجهد باش يخدمو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00210,ضياع ديال الفلوس قهرتونا بالسلعة ديال شينوا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00211,ردو بالكم راه تتجرح لا خدمتي بزيرو ديالها,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00212,وصلاتني مهرسة و كنعيط ليهم مكايجاوبونيش بغيت فلوسي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00213,لاحول ولا قوة الا بالله الله ياخد فيكم الحق النصابة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00214,خدمة العملاء عندهم زييييرو سيمانة باش يبدلو ليا الماكينة لي وصلات مهرسة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00215,لقيتو المغاربة حنان كتبيعو لينا الزبل خدمت بيها سيمانة وهي تخسر، خاص نديرو عليكم شي حملة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00216,الدولة خاص تتدخل كيفاش تيبيعو السلعة ديال الشينوا دغيا تتخصر بثمن غااالي لا حول ولا قوة الا بالله,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00217,أسوء تجربة دوزتها فحياتي كرهتوني نشري من الانترنت,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00218,لي بغا يضيع فلوسو يشري من عندهم ماكينة زيرو و غير كتشري من عندهم مكيبقاوش يجاوبو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00219,كتكدبو علينا فالاشهار وصلاتني صغيرة و دايرة بحال لعب عاشورا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00220,البنات متشريوهاش راه متتحيد والوووو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00221,شريتها دوزات عندي سيمانة و خسرات بقاو فيا غا فلوسها,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00222,وصلوها ليا من بعد سيمانة وخا كاتبين التوصيل ف 24 ساعة وفلخر جربتها حالتها,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00223,مكتعصر والو وخاص تبقا تبدل ليها الباتري كولا سيمانة شرات ليا صداع مع راجلي حيت مكانش بغاني نشريها,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00224,كتخدم 15 دقيقة وكيخصك تشارجيها حسنا بكري,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00225,لي بغا يشريها نبيعها ليه بنص الثمن خدمت بيها نهار واحد و صراحة معجباتنيش,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00226,عنداكم تقولبو بحالي راه ماعصارة ما والو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00227,زيرو ديالها عيان و مكتصلاحش للشعر,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00228,شريتها لراجلي خدم بيها يوماين و خسرات,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00229,شريتها ندوز بيها رمضان باقي موصلش رمضان و خسرات الله ياخد فيكم الحق,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00230,مكتشبهش للاشهار كاع فاش جات درنا فيها ليمون كبير كعما بغات تسد كتصلاح غا ليمون صغير,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00231,خديت الماكينة ديا لحسانك و فاش بغيت نجربها جاتني خفيفة و كدير صداع بزاف و دغيا كيسالي شارج,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00232,ماكينت العصير رونات ليا الكوزينة كاملة كتعصر و فنفس الوقت الليمون كيسيل من جناب لدرجة ضربني ضو و فيها صداع بلا فايدة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00233,هاذ المنتج مكيحسن والو! وكينتف الشعر فاش كاتحسن به ... خاصني ديما نخليه في الشارج باش نخدم به,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00234,هاد العصارة فيها الصداع بزاف و كتخلي طراف ديال ليمون بدون عصر,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00235,لاعلاقة مع حقيقة، مغشوش و البطارية شبه منعدمة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00236,هذا المنتوج لي باغي اضيع فلوسو و صافي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00237,الباطري ديالها ماكانتش بالقوة لي كنت متوقعها و لي واصفينها بالاضافة لانها ماكاتحيدش الزغب كامل فتدويزة وحدة عكس ماكينات اخرين..,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00238,هاد المنتج لاحضت انه ماكيعصرش الليمونة كاملة فاش كانحيدها كانلقا بلي مازال فيها كاتعصر..,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00239,هدا المنتج غير فعال 100٪ مكيبقاش خدام لمدة طويلة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00240,منتج مايستاهلش التمن ديالو و ماشي كيف داير و غير مطابق للوصف و مكنصحش الزبناء بيه,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00241,جودة المنتج ناقصة بزااف و طريقة تغليف ديالو كانت ناقصة، حاولو تحسنو من الجودة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00242,هاد البرودوي ماشي افيكاص و كيقصح مقارنة مع المنتوجات لاخرا وحتى النتيجة زيرو كيخص تبقا تعاود,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00243,مخداماش مزيان مكتعصرش كاع الليمونة نص كنكملو بيدي، زيد عليها مكتفرقش لعضومة تاهوما كدوزهم مكنصحش بيها خصوصا سيرفيس عندهم زيرو كنعيط باش نشكي مكيجاوبونيش. نصابة حضيو راسكم,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00244,أسوأ ألة حلاقة خدمت بيها فحياتي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00245,عصارة عيانة و ما تستاهلش حتى درهم!,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00246,هاد العصارة صعبة بزاف فالتنظيف و التركيب. كتجي مع بزاف دالقطع و صعيب تجميعها و تنظفها بسرعة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00247,منتج سيئ الجودة مكنصحش بيه كيضيع كتر من النص فالليمونة و كأس العصارة صعب التركيب و كيوحل,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00248,الة حلاقة ضعيفة الجودة دغيا كديشرجا خاصك تبقا دير ليها البريز ديال الضو و تجودة الحلاقة علا قد الحال,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00249,لا علاقة مع تصويرة فالحقيقة صغير و مكيحيد حتا حجة مكنصح حتا واحد يشريه,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00250,كضيع الوقت حتاش كتعصر ثقيل,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00251,المنتج غالي بزاف و فيومين كيبدا ينود الزغب,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00252,كبير بزاف كيخود مساحة كبيرة ف الكوزينة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00253,الا درتيها فالضو گغما كتعصر مزيان ضروري خاصك ديري بيديك باش يتعصر ليمون مزيان,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00254,منتوج لا علاقة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00255,الا كنتي مزروبة غادا ضيع ليك الوقت,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00256,غالية علا والوووووووا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00257,كتخلي ليطاش و ضروري خاص دير كخيم,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00258,كينين بزاف ديال منتجات لحسن منو و رخص,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00259,من أحسن تمشي صالون ولا تشريها دغيا كديشارجة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00260,التوصيل عندهم داير بحال كونيكسيو فالمغرب بجوج تقال,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00261,متخلصوش حتا توصلكم و تقلبوها انا وصلاتني مهرسة كتر من سيمانة عاد بدلوها ليا، الخدمة ديالها على قد الحال,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00262,نصابة حضيو راسكم غير تتخلصوهم مكيبقاوش يجاوبوك,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00263,معجباتنيش وبغيت نردها ليهم مبغاوش وموراها مبقاوش كيجاوبوني لاحول ولا قوة الا بالله,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00264,لا علاااقة سلعة ديال الشينوة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00265,تصدمت فاش وصلاتني صغيرة وكتبقا تبلوكا وخاص تكمل بيديك باش تعصر,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00266,منتج جد سيئ ماكسمعوش مزيان وجودة الصوت مازويناش ندمت علاش شريتهوم,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00267,هاد ليزيات كانو مزيانين وخدامين فلول مزيان ولكن من بعد سيمانة بدا صوت كيتسمع فيه التخرشيش وهادشي غا محافظة عليهم، صراحة ندمت لي خديتهم غالين علي لي ف علي اكسبريس خداتهم صاحبتي ب 15 درهم و صدقو مزيانين,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00268,هاد المنوج مكنصح حتا وحد يشريه حتاش ذغيا كيديشرجة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00269,ما كنصحش بهاد المنتج ، تعطلو عليا بزاف فالتوصيل ، و ماشي فحال الوصف,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00270,خايبين صراحة مكنقدرش ندوي بيهم ابيل و الصوت ديالهم مواضحش و صغار بزاف,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00271,كاليتي عيانة كتحس بيهم رهاف طيحة وحدة اتهرسو و مكيشدوش فالودن اذا ساهل اطيحو و اتهرسو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00272,منتج زوين و كيعصر الليمون بطريقة مزيانة ولكن كيتعطلو بزااف ف ليفريزون و حتى السيرفيس 0,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00273,عيانين مكيشدوش شارج، وزيد كبار كيضرو فالودن وحتا من الصوت ماشي صافي كومونضيتهم فالابيض وجاوني فالاكحل!!,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00274,هاد المنتج الثمن ديالو كتر من الجودة مانصحش تشريوه,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00275,لكاليتي ديال الصوت عيانة مصافياش المشكلة هي دغيا كيديشارجاو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00276,هاد المنتج صوت ناقص و كيضر في الادنين,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00277,هاد لكيت مكاي شدوش فالودنين مزيان زائد أنه صوت الخارجي كاغلب على صوت الداخلي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00278,سماعات دات صوت رديئ الجودة و دغيا كيخسرو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00279,هاد المنتوج نقدر نقو عليه زوين من ناحية الجودة ولكن لكموند كتعطل بزززززاف باش توصلك خدمة التوصيل عندهم ناقصة بزاف.,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00280,صراحة الصوت فيهم زوين ولكن فيهم واحد المشكل ديال الشاارج لي كل ساعة خاصك تشارجيهم.,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00281,هاد ليزيات كيطيحو من الودن بسهولة و ب التالي كيضيعو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00282,هاد الكيت الشارج فيهم مزيان ولكن فالمكالمات ماكايتسمعش الصوت ديالي مزيان و ماكايعزلش الصوت,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00283,تجربة خيبة مع هاد الايربودس صوت فيهم عيان و نااقص و عاد زيد كول مرة كايتقطع الصوت مرة مرة و ماكاتبقاش تكونيكطا بالبلوتوت و زيدك الشارج كايخوا دغيا خاص كول مرة تشارجا مانصح تواحد يشريها,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00284,هادو فلول كانو مزيانين موراها وحدا رجعات كتسمه تخرشيش و لخرا صوت بعيد بزاف مكنصحكمش تشريوهم,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00285,ليزيات عيانين مكيشدوش شارج بزاف أو صوت مصافيش كتبقا تسمع تخرشيش منصح بيهم تواحد,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00286,شريتهم سيمانة هادي خسرات ليا لودن ليسرية + لمايك كيتخرشش,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00287,وصلوني دغيت ولكن خايبين الصوت ضعيف و دغيا كسالي ليهم شارج منصحكمش بهاد لكيت,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00288,لكاليتي ديال الصوت عيانة مصافياش المشكلة هي دغيا كيديشارجاو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00289,هاد المنتج صوت ناقص و كيضر في الادنين,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00290,هاد لكيت مكاي شدوش فالودنين مزيان زائد أنه صوت الخارجي كاغلب على صوت الداخلي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00291,الصوت فيهم زوين ولكن فيهم واحد المشكل ديال الشاارج لي كل ساعة خاصك تشارجيهم.,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00292,هاد الماركة نااااقصة و مكيتشارجاوش دغيا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00293,هاد العصارة كانت غتسبب فالموت ديالي ، كنت كنعصر حتا نقزت من بلاصتي بالضو حفضني الله من تما لحتها,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00294,هادي كانت عند جارتي خيبه مكتعصرش مزيان,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00295,خدمو ليا لمدة ساعة مبقاوش بغاو حتى اتشارجاو ردو ليا رزقي بغيت فلوسي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00296,نصابة شريت من عندهم هاد الكيت خدمو ليا يوماين و خسرو، صراحة بحال هدو لي كيخليوك متبقاش تشري من الانترنيت,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00297,ماتيقوش فالصور لي حاطين العصارة صغيرة بزاف خاص دير فيها ربع ليمونة ضيعوني ف 300 درهم الله ياخد فيهم الحق,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00298,طوندوز تحسن بيها اخلاقك ايما لا عولتي على هادي باش تحسن شعرك بقيتي تما. خاص الدولة دير شي حل باش هاد النصابة ميبقاوش يديو فلوس عباد الله باطل,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00299,بغيت غا شي واحد من مصلحة الزبناء يجاوبني!!! واش هكا كتعاملو مع الكليان ديالكم؟؟ ندمت حتا تعاملت مع هاد النصابة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00300,جارتي شرات وحدا غا ب 100 درهم من القيسارية وخدامة حسن من هادي لي بعتو ليا. ايلا بغيتو ضيعو فلوسكم شريو من عندهم حتى نتوما,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00301,عملي وسهل الاستخدام. يدوم شحن طويلا. يزيل الشعر بشكل شبه تام. انصح به,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00302,مكنصحش بيها,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00303,صراحة خدامة مزيانة بزاف كتسخن مزيان دبا دوزت بيها صيف كامل و باقا مزيانة غير هو ديك لاسيغ لي كيعطيو معاها خايبة من الاحسن متستعملوهاش كاع حيت كاتبقا لاسقا فلماكينة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00304,لاباس بيه,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00305,قاضية الغرض,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00306,مقارنة بالسعر المحرك قوي خامة الصنع قوية يبدو كمنتوج بريميوم لكن بثمن بسيط بعد التجريب جميع الملحقات تعمل بشكل جيد رائع لازالةالشعر من جميع مناطق الجسم لرجال و ليس الوجه فقط متعدد الاستعمال,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00307,ماشي داكشي لي كنت كنتسنا ولكن هانيا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00308,صراحة طووووب,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00309,عملية وساهلة فلخدمة و الشارج كيشد تقريبا 90 دقيقة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00310,زوينة أ الاخوان لشي واحد مرة مرة يضرب بيها اللحية و يقاد الحالة أما دوك لي تايبغو يدمرو عليها راه ماتصلحش باينة غير من ثمنها المتواضع بزاف,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00311,عيانة منصحمش بيها اخوتي غا من الثمن يبان العربون,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00312,عمليه . تادي المطلوب,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00313,منتج جيد و الثمن جيد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00314,إنه جيد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00315,لابأس به,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00316,جيد جدا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00317,سهولة الاستعمال مع امكانية تغيير اسنان المشط,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00318,تمكن هذه الآلة من حلاقة الشعر في زمن فيروس كورونا والحجر الصحي المنزلي الجماعي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00319,فلوقت,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00320,شكرا لقد توصلت بالطلبية,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00321,ناضيا هاد طوندوز,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00322,هدا المنتوج سيء يجب اعطاء معلومات صحيحة على المنتوج,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00323,جودة رديئة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00324,هي صالحة غير لليمون الشي لاخور لاعلاقة المشكل ديالها ماكتخدم ديريكت بالضوء ضروري تشارجا وباتري واش تيصبر او لا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00325,مخداماش مع عصير الافوكا و الحليب و غيرها من العواصر ..عملية غي مع الليمون الحامض الباربا الخ,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00326,شريتها عينا ورضيتا ليهم,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00327,غير صالحة تماما خاصك كل مرة الضغط على زر التشغيل باش طلع و تنزل، و متتعصرش مزيان و تتعطل بزاف تعصر باليد تكمل قبل منها.,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00328,لا أنصح لا أنصح أي أحد على شراء هدا المنتج سيئ لا مقارنة ببعض المنتجات,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00329,مابيهاش صافا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00330,كل ما تريد حلاقته موجود,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00331,جيد جدا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00332,ماشي احسن وحدة ولكن مزيانة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00333,سهل الاستعمال ويتميز بشفرة حادة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00334,منتج فعال في حلق شعر الرأس و الذقن ايضا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00335,مشكل فالباتري,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00336,منتوج جيد و سهل الاستعمال,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00337,لا يصلح لشعر الرأس,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00338,الة ممتازة للحلاقة شكرا جوميا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00339,إستعملتها لفترة لكنها لم تعد تشحن,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00340,طوندوز مزيانة مقارنة بالثمن ديالها,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00341,مازوينش وباراكا من الكدوب,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00342,أكثر مما توقعت، أنصح به رغم التأخير في التوصيل,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00343,جيد، واعجبني,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00344,ناضية كنصح بيها,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00345,مزيانة ولكن لمكانتش عندك اللحية بزاف واعرة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00346,قاضية حاجة باللحق ماشي طوب,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00347,الدوندوس رائعة . تعمل جيدة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00348,لقيت فيها آثار ديال الشعر صغير . من غير هادشي خدامة مزيان,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00349,ناقصة شوية,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00350,يفي بالغرض,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00351,صراحه زوين خدام مزيان مندمتش عليه خدام مزايان جاني اول مخدامش عواد رجعو ليا فلوس خديت هذا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00352,جودة عالية وبأسعار تنافسية في المستوى شكرآ لكم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00353,مزيان لشعر لي خايب فيه مفيهش زيرو اما عموما را مزيان مقارنة بثمن تاعو,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00354,منتوج لابأس به,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00355,انصح بها زوينة بزاااااف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00356,الصراحة أنيقة ومليئة بالأكسيسوارات نتمنى تكون الخدمة ديالها أنيقة كذلك,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00357,أنصح بشراء,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00358,مشكل في البطارية من أول يوم منتوج لم يستمر لمدة أسبوع واحد,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00359,حاليا مفيها حتى مشكل، مزيانة، نشوفو مع الوقت واش غاتصبر,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00360,بالنسبة للناس الذين يرغبون في حلق اللحية فهذه الآلة تحلق بمقياس 0.1 ملم ...فهي بالتالي اقرب لموس الحلاقة... المحرك قوي جدا بحيث لا يتعثر في شعر اللحية ولو كان الشعر قويا ...ربما عيبها الوحيد ان قطعة المعدن ترتفع حرارتها سريعا .. على العموم انصح بها فهي افضل بكثير من الالات المتوفرة في الاسواق بثمن بخس..,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00361,آلة حلاقة ذات جودة عالية,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00362,عصارة من حجم كبير وجودة رائعة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00363,مزيانة (ديال البلاستيك),positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00364,زوينة عملية مي كانت غادي تكون حسن كو كانت بالزجاج,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00365,صغيرة و تفي بالغرض,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00366,زوينة و خفيفة وخا تتهز غير كمية قليلة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00367,خفيفة و عملية وخا صغيرة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00368,واعرة خدامة ياسلام مفيهاش صداع غي هيا ادا كانت 1لتر كانت غتكون احسن,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00369,منتج جيد لكن حجمه صغير,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00370,وخا صغيرة مزيانة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00371,ناضية انصح بها تديها معاك فينما بغيتي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00372,لم يشتغل منتج أظن أن هناك عطل به,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00373,لا تعمل للأسف كنت انتظرها بفارغ الصبر لكن بمجرد أن جربت عليها عصير الموز لم يرد أن يعمل او يعمل فقط لثواني ويتوقف قمت بشحنه طوال الوقت لكن نفس المشكلة واجهتها,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00374,صغيرة جدا ليست كصورة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00375,صغيرة الحجم وقوة الدوران ضعيفة نوعا ما,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00376,صغيرة وتقضي الغرض بالنسبة لشخص واحد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00377,ما بيهاش والحجم صغير على الصورة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00378,لم أجربه بعض تبدو جيدة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00379,جميل اوصي بهادا البائع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00380,وصل بعد اسبوعين رائع يعمل بشكل جيد و شكله لطيف أوصي به بشدة .,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00381,منتوج جيد تسليم سريع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00382,محرك لا يعمل جيدا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00383,صغيرة وكديشارجا دغيا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00384,هي جيدة الصنع. الا حضي انا جاءت عاطلة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00385,إنه ليس عملي كما يوجد بالفديو,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00386,جيد صدمت بالحجم فقط ولكنها عملية,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00387,انها لا تعمل بشكل جيد ضعيفة في خلط الفاكهة تتوقف كل 6 تواني لم تعجبني,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00388,زوينة مقارنة مع ثمن ديالها,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00389,لاعلاقة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00390,منتوج لا يعمل,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00391,ما بيهاش تديباني بيها شي فواكه بحال لبنان شي فواكه ميكونش قاصحن,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00392,لا يمكنها طحن أي شيء ضعيفة جدا منتوج تقويمه أقل من الصفر,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00393,لم اتوصل بيه انا غاضب جدا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00394,كتحيد مزيان نشوفو واش تصبر بزاف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00395,المنتج وصل معطل ب 3 ايام، مزال مجربتو، كنصح بيه,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00396,غير صالحة للاستعمال,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00397,بعد استخدام اسبوع فهية جيدة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00398,منتج صغير جدا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00399,لديها صوت مزعج وليست جيدة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00400,كتقصح،صعيب تحيد شعر,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00401,قريب جدا للوصف في الصورة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00402,جميل يزيل الشعر,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00403,تعمل بشكل جيد. لكن لا تظهر ضوء لاكتمال الشحن.,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00404,مقبول بالنسبة لسعره. (تنبيه: هذه آلة دورها قطع الشعر مثل شفرة الحلاقة وليس النتف من الجذر),positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00405,خدامة مزيااان,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00406,لم يتم تجربتها بعد,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00407,مثل صورة شكرا توصيل مجاني الى المغرب شكرا للبائع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00408,زوينة صغيرة و خفيفة و خدامة مزيان جات ف اومبالاج مقادا كولشي فيها وكتشارجا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00409,حبيتها زوينة مطابقة للوصف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00410,تشتغل بشكل جيد لكنها صغيرة لم تجرب بعد,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00411,منتوج جميل وتوصيل سريع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00412,أعجبتني,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00413,جيد ويعمل جدا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00414,لا بأس به,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00415,لم اجربها بعد لكنها تبدو بجودة جيد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00416,منتوج م اومبالي مزيان و طاي ديالو صغيرة تقدري ديريه فصاك مكاياخدش مساحة بزاف، مزال مجربتوش,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00417,واعر جربتو و خدم مزيان شكرا للبائع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00418,زوينة كومونضيتها لصاحبتي و فاش وصلات عجباتني و عاودت كومونضيتها ليا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00419,جاتني مكتحيد والو الوسطانية و منعرف,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00420,جميلة لم اجربه بعد صغيرة قليلا لكن جيدة على العموم انصح بيها,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00421,صغير و كيوت,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00422,منتوج لا بأس به ... يحتاج لبطاريتين فقط,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00423,توصيل سريع ومجاني شكرا للبائع وعلي اكسبريس,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00424,منتوج جيد يعمل بالبطارية وتوصيل سريع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00425,جودة رديئة جداالمنتج جيد ووصلتي قبل الوقت المحدد شكرا علي اكسبريس,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00426,لم اجربها لكن يبدو البلاستيك جودة عادية.,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00427,توصيل سريع شكراا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00428,مزيانة الخوت فابور مع سبيداف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00429,وصل قبل الموعد شكرا للبائع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00430,واعرة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00431,منتج رائع شكراً لك,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00432,عجبتني,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00433,وصلو قبل الوقت والمنتجات كلها تعمل بشكل جيد شكرا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00434,جيدة مقارنة بالسعر ووصلت جيدة وبسرعة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00435,جيدة وصلت قبل الموعد و سليمة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00436,وصلات للمغرب ف 15 يوم بالضبط الرباط منتوج زوين bravo jac staner الفايسبوك ديالي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00437,مزيانة الخوت وخفيفة وصغيرة قاضية الغرض بالمزيان وغتنفع ناس لي كيسافرو ولا لي كيتريبيو الرحلات,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00438,جميل جداا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00439,وصل في حالة ممتازة قبل موعد محدد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00440,منتوج مطابق للوصف وسرعة في الوصول في حالة جيدة لم اجربها بعد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00441,زوينة خودو ديال 40dh حسن فيها سنسن كبار ولكن نتمنى تحلو المشكل شركة شحن سيبداف تقيلة وصلني ف 20 يوم عكس البوسطة وصلني 12 يوم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00442,منتوج جميل,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00443,ليست جيدة بما فيه الكفاية,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00444,تنذوز ناقص و كاملوا بلاستيك، مهم مكستحقش ناخدوا واخا رخيص,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00445,منتج دون المستوى كنت أظن اني اني فزت بآلة حلاقة لكن عندنا استلمتها وجدت غبر دلم بل مجرد لعبة اما التوصيل فشكرا على الخدمة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00446,لا باس بها تقدي بالغرد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00447,تغليف غير جيد,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00448,جودة جيدة انصح بهذا البائع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00449,مكينة حلاقة ذات جودة رديئة ومصنوعة من البلاستيك,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00450,من البلاستك,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00451,منتجع مزيان حساب فلوسو متوقعش شي حاجة مزيانة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00452,جيدة والتوصيل جيد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00453,حجم صغير على المتوقع,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00454,دراري تساع مشريوهاش عيانة خديت 3 وزرفت فيهم ماشي مشكل عطيوها,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00455,لا يعمل,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00456,غير فعال,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00457,ليس بالجودة المتوقعة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00458,صغير الحجم,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00459,يسبب جروح و الام على مستوى الابط ، غير فعال بالنسبة للابط,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00460,آلة حلاقة مقبولة مقارنة بالثمن,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00461,في التجربة لكن ليس كما توقعت,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00462,الآلة صغيرة ليست كما في الصورة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00463,لم يصلني كما هو ليس به شاحن ومكسور,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00464,متوسط مقارنة مع الثمن,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00465,الصورة توضح مدى جودة الآلة في الحلق توصلت بها مكسورة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00466,جيد مقابل الثمن شكرا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00467,لا بأس مقبول لكنه ضعيف في ازالة لحي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00468,مزيانة مقارنة مع الثمن,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00469,المعاملة والمنتجات رائعة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00470,توصلت به رائع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00471,رائع جودة عالية,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00472,منتوج لابأس به للاستعمال العادي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00473,لم تجرب بعد لكنها تبدو جيدة و صغيرة على ما يبدو في الصورة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00474,لم استعملها بعد يبدو جيد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00475,كما هي موضحة تعمل بفاعلية ممتازة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00476,منتوج دو جودة رديئة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00477,جودة المنتج رديئه جدا ليس مثل الصوره,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00478,ماشي هية لي فصورة حيت غي بلاستيك,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00479,منتوج لا اوصي به,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00480,منتوج لا يعمل رغم الشحن الكهربائي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00481,حقا هذه المنتوجات متل العبة لا أنصصح اي شخص بشرائها لانها لا تشتغل بكفائة فقط لعبة قمت بإسترداد اموالي بعد تجربتها لا أنصح البائع في بيع مثل هذه الأشياء في AliExpress فمثل هذه الأشياء تعيق تقدم الشركة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00482,المشطة المرافقة لآلة الحلاقة حجمها أكبر من الآلة الحلاقة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00483,لا تعمل قمت بشحنها لكن لم تشتغل,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00484,ليست جيدة انها خفيفة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00485,منتوج مطابق للصورة، وكما طلبته، شكراً للبائع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00486,على العموم اشكر البائع على مجهوداته ولكن هذا المنتج سيء لان لیس به مصباح يظهر متى تم شحن المنتج او اذا انخفض الشحن لا يوجد به اي علامه تظهر ذلك,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00487,المنتج وصل في حالة جيدة شكرا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00488,صغير وجميل و جد عملي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00489,جيد نسبيا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00490,ثمن مناسب لكن الشفرات لا تعمل جيدا,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00491,كل شئ على احسن ما يرام,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00492,وصول سريع ومنتوج جيدا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00493,منتج جيد ومفيد لقد تمت تجربته للتو وفوجئت لجودته كل الشكر والتقدير للبائع المعتمد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00494,واعرة بزاف كتر من داكشي لي توقعت والله,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00495,زييييرو ناضيي والله,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00496,لباس مقارنة مع السعر,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00497,زوينة تماما كالصورة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00498,مزال ماجربتاش ولاكن مزيانة خدامة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00499,رائع جدا جدا و شكرا ليك,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00500,مزيانة للشعر الخفيف,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00501,شكراً لليقرور. الطلبية وصلت في وقت مبكر لم اجربها بعد لانها اتت بدون بطارية,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00502,منتوج رائع يعمل جيدا و قد وصل مجانا بدون جمارك وتوصيل,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00503,وصل في أفضل حال، لم يجرب بعد لكن على أي حال جيد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00504,خامات المنتج ليست جيدة تم زيادة ضريبة بدون اي سبب لا انصح بهذا البائع غير صادق في وصف المنتوج,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00505,لم ترسل لي زيت المكينة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00506,السلام عليكم لقد وصلت في حالة جيدة التغليف كان ممتاز شكراً للبائع لم أجربها بعد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00507,مزيانة وخا صغيرة شويا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00508,مكينة حلاقة ممتازة وتوصيل سريع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00509,انها جيدة ... بالنسبة لدراري لي غادي يشريوها راه صغيرة فالحجم مكبيراش,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00510,المنتج جميل التوصيل في الوقت,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00511,بعد التجربة عيانة شوية وكتحس بيها فاشلة حتى جودة التصنيع نقص بزاف,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00512,تغليف سيئ قيد التجربة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00513,لا يعمل بشكل صحيح لأنه يقوم بجرح الجسم بحيث يترك احمرار مما يسبب ألم في المكان الذي تحلقه,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00514,منتوج مطابق للصورة والوصف توصلت به بسرعة، وبحالة جيدة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00515,ليس كما في الصورة وحتى الحلاقة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00516,مشكلة آلة الحلاقة أنها تعمل لكن عند استعمالها تؤثر على الجلد ويبقى هناك بعض السواد الذي لا يزول بشكل سهل بل مع مدة طويلة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00517,لا يعمل كما يجب,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00518,عدم إزالت الشعر الموجود بالدقن,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00519,منتج ضعیف و وصفه ضعیف,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00520,ليس مثل الوصف سيء للغاية,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00521,قلتم انها بشاحن و اكتشفت انها تعمل ب بطارية بدون شاحن,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00522,متوسط في الإستعمال لاكن تمن جيد,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00523,مقرن بثمن ليس سئ,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00524,تعمل ببطارية خارجية (حجرة),negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00525,منتجات رائعة بجودة متواضعة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00526,في الصور عاملين يعمل بالكابل لكن يعمل بالبطارية و في بعض الأحيان لا يعمل,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00527,منتوج غير جيد وصلني معطل لا يريد الاشتغال لا أنصحكم به,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00528,يأتي بدون بطارية,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00529,وصلاتني دغيا ولكن مزال مجربتها,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00530,منتوج جيد يحتاج الى تخفيص في ثمنه هذا المنتج يجب ان يكون ذو دقة علية في تركيبته التقنية الفريدة الهادفة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00531,خاصها حجرة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00532,اله حلاقه جميله للانف والاذن لم اجربها بعد,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00533,متوسط مقرنة بالثمن وصلت بدون بطارية وبدون رسوم جمركية,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00534,منتوج عملي. افضل,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00535,توصيل سريع في 17 يوم و الجودة مناسبة مقارنة مع الثمن,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00536,جيدة بدون جمارك وصلت مع سيبداف شكرا للبائع و علي اكسبريس وتحية للمغاربة ، حاجة لمغتر دوش ليها البال انها خصك تشري بطارية دايرة 6 دراهم بنسبة للاداء جيدة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00537,على العموم جميلة جدا احببتها .,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00538,إنها صغيرة في الحجم مع عدم وجود الزيت الخاص بها,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00539,لم يتم تجربة المنتوج بعد لكنه وصل في حالة جيدة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00540,سماعات في المستوي لكن للاسف مؤخرا ارتفع ثمنها,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00541,مقارنة معا الثمن باش خديتهم فراهم واعرين . و تا فشارج كيصبرو غا هو الموشكيل لي لقيت هو صغير يبقاو ليا فلودن كتحس بحال ایلا كبار على الاذن,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00542,سماعة جيدة حصلت عليها في العرض الترحيبي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00543,سماعات جميلة المضهر صوت الباص ناقص,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00544,جربتهم زوينين او كیشد و شارج,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00545,منتوج جيد وسرعة في الشحن,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00546,للأسف الصوت ينقطع عندما يكون الهاتف في جيبي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00547,ناضيين الخوت غي زعمو عليهم هاصة ايبي كان فيهم عرض,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00548,زوينين بزاف بدون جمارك مع عرض choice,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00549,فيهم الصوت واعرین و مجهدیییین,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00550,حتى ها دو زوينين خدوهم على حسابي شارج تشدو,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00551,الصوت زوين غير فيها واحد تشويش لي عندو مشكل معاها بلا متاخدهوم,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00552,سلعة جيدة ولكن لا أنصحكم بشراء الآن . لأن الأثمنة مضاعفة ولا تستحق هذه الأثمنة. باي الكسبريس,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00553,صراحة الليزيات من ناحية البطارية وجودة الصوت ف 5/5 ولا كن خويا ولا ختي الى ما عندكش شي ودنين كبار غير بلا ما تشريهم حيتاش انا ما بغاوش يدخلولي لودني مع العلم ودني ماشي صغيرة.,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00554,العيب الوحيد والخطير هو انه يسبب صداع والم في الرأس,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00555,جميلة جدا صوتها واضح و مرتفع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00556,ناضين غير تقداوهم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00557,الروعة يسلام صوت صافي جدا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00558,ليزيات ناضين الخوت شري بعينيك مغمضين الشحن مجاني,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00559,منتوج دو صوت جيد أنصح به إرسال سريع DDP,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00560,توقعت جودة اكثر لاكن مقارنة بالثمن جيدة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00561,يوجد تاخير لاكن جوذة رائعة مقارنة بالتمن صوت رائع,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00562,السماعة جميلة ونوعية جيدة والثمن جد مناسب 2.7 دولار العيب الوحيد في هذه الشحنة أنها تأخرت كثيرا مقارنة مع الشحنات الأخرى أنصح بهذا المنتوج في حالة التخفيض,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00563,واعرين وصوت ناضي والابعاب مزال مجربت,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00564,لم أجربها بعد ولكن تبدو جيدة وجودة عالية,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00565,الدراري ليزيات ناضين كيوصلو بلا ديوانة تسناو الثمن انزل و شريوهم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00566,ممتاز ، جودة جيدة للموسيقى والمكالمات ، بالنسبة للمكالمات مقبولة جدا اما الموسيقى رائعة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00567,سماعات مدهشة جميلة جدا وصوت نقي بدون جمارك,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00568,زوينين فالشكل والجودة العيب الوحيد هو الصوت منخفض قليلا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00569,بنسبة لمغرب وصلاتني ف 13 يوم و الجودة مزيانة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00570,جمييييل انصح به صوت جيد وعالي الجودة ، لكن تمن باهض,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00571,واعرين كنت حاكرهم صوت زوين فيهم حسن من ديال بيم كنت خديتهم بي 200 درهم,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00572,مبقاتش خدامة من بعد الاستعمال ديال 5 دقايق ومكاينش فعالية,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00573,عنداكم تقولبو هاد الماكينة لا علاقة متتحسن والو غا تقولبت فيه,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00574,منتوج مقبول مقارنة مع تمنه,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00575,خامات الصنع ناقصة ولكن مبيهاش مقارنة بالتمن,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00576,رديء,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00577,مكتفينيش مزيان,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00578,زوينة بزاف مقابل الثمن,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00579,انها آلة جيدة رغم خيفة وزنها ولكنها ممتازة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00580,زيرو أدراري متشريوهاش,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00581,تعمل لكن لا تزيل الشعر لا أنصح بتاتا بها,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00582,جيد مناسب مع ثمنه,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00583,ما بيهش,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00584,شحن البطارية لا يتعدا 30 دقيقة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00585,منتج جيد جدا ، غير هو كياخد الوقت باش تحيد بيه جربتو على المنطويات ديالي والنتيجة كانت مزيانة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00586,مزيانة لا بغيتي تحيد بيها شعر ولكن متصلاحش لا بغيتي طراسي اللحية,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00587,كتسخن بزاف والموطور ديالها صغير بالنسبة للاداء متوسط إلى ضعيف,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00588,مراضيش علي لبرودوي ماشي كيفما شفت فالفيديو ديالكم,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00589,هذا الجهاز من البلاستيك غير عملي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00590,عادي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00591,منتج جيد وكيشد السارج بالاخص زيرو كيخدمو مزيان غير هو متخدموش على شعر طويل كينتف حيت عندو حديدات ممغطيينش,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00592,الآلة صغيرة بالمقارنة مع الصور التي شاهدتها المرجو إعطاء الحجم الحقيقي للآلة في المرة المقبلة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00593,صفقه ممتازه بعد استعماله جيد جدا,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00594,بالنسبة لمكينة ب 30 درهم راه مزيانة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00595,الاخوان را صغير على التصاور ولكن قاضي غراض,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00596,احسن بائع الكومند وصلات ناضية وكلشي خداام,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00597,منتوج ضعيف غير عملي,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00598,مكنظنش غاتكون عندها فعالية قوية و لكن واخا هكاك مزيانة,negative,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,negative,already_labeled
+MDAFR_00599,يستاهل التجربة,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled
+MDAFR_00600,زوین داكشي وصل فابور مع سبيداف بلا ديوانة داكشي ناضي كناضي,positive,Darija,Moroccan Darija,Arabic,MDAFR_fake_reviews,positive,already_labeled

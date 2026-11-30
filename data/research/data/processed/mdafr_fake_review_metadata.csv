@@ -1,0 +1,601 @@
+﻿id,product,fake_review_class
+MDAFR_00001,hair trimmer,1
+MDAFR_00002,hair trimmer,1
+MDAFR_00003,hair trimmer,1
+MDAFR_00004,hair trimmer,1
+MDAFR_00005,hair trimmer,1
+MDAFR_00006,hair trimmer,1
+MDAFR_00007,hair trimmer,1
+MDAFR_00008,hair trimmer,1
+MDAFR_00009,hair removal machine,1
+MDAFR_00010,hair removal machine,1
+MDAFR_00011,hair removal machine,1
+MDAFR_00012,hair dryer,1
+MDAFR_00013,hair dryer,1
+MDAFR_00014,hair dryer,1
+MDAFR_00015,hair dryer,1
+MDAFR_00016,hair trimmer,1
+MDAFR_00017,hair trimmer,1
+MDAFR_00018,hair trimmer,1
+MDAFR_00019,hair trimmer,1
+MDAFR_00020,Body Slimming Belt,1
+MDAFR_00021,Body Slimming Belt,1
+MDAFR_00022,Body Slimming Belt,1
+MDAFR_00023,hair removal machine,1
+MDAFR_00024,hair removal machine,1
+MDAFR_00025,hair removal machine,1
+MDAFR_00026,hair removal machine,1
+MDAFR_00027,hair removal machine,1
+MDAFR_00028,hair removal machine,1
+MDAFR_00029,hair removal machine,1
+MDAFR_00030,hair removal machine,1
+MDAFR_00031,Mixer,1
+MDAFR_00032,Mixer,1
+MDAFR_00033,Mixer,1
+MDAFR_00034,Mixer,1
+MDAFR_00035,Mixer,1
+MDAFR_00036,Mixer,1
+MDAFR_00037,Mixer,1
+MDAFR_00038,Mixer,1
+MDAFR_00039,Mixer,1
+MDAFR_00040,Mixer,1
+MDAFR_00041,Mixer,1
+MDAFR_00042,Mixer,1
+MDAFR_00043,Mixer,1
+MDAFR_00044,Mixer,1
+MDAFR_00045,Mixer,1
+MDAFR_00046,mini shaver,1
+MDAFR_00047,mini shaver,1
+MDAFR_00048,mini shaver,1
+MDAFR_00049,mini shaver,1
+MDAFR_00050,hair removal machine,1
+MDAFR_00051,hair removal machine,1
+MDAFR_00052,hair removal machine,1
+MDAFR_00053,hair removal machine,1
+MDAFR_00054,Mixer,1
+MDAFR_00055,Mixer,1
+MDAFR_00056,Mixer,1
+MDAFR_00057,Mixer,1
+MDAFR_00058,Mixer,1
+MDAFR_00059,Mixer,1
+MDAFR_00060,mini shaver,1
+MDAFR_00061,mini shaver,1
+MDAFR_00062,mini shaver,1
+MDAFR_00063,mini shaver,1
+MDAFR_00064,mini shaver,1
+MDAFR_00065,mini shaver,1
+MDAFR_00066,mini shaver,1
+MDAFR_00067,mini shaver,1
+MDAFR_00068,mini shaver,1
+MDAFR_00069,mini shaver,1
+MDAFR_00070,mini shaver,1
+MDAFR_00071,headphones,1
+MDAFR_00072,headphones,1
+MDAFR_00073,headphones,1
+MDAFR_00074,headphones,1
+MDAFR_00075,hair trimmer,1
+MDAFR_00076,hair trimmer,1
+MDAFR_00077,hair trimmer,1
+MDAFR_00078,hair trimmer,1
+MDAFR_00079,hair removal machine,1
+MDAFR_00080,hair removal machine,1
+MDAFR_00081,hair removal machine,1
+MDAFR_00082,hair removal machine,1
+MDAFR_00083,hair removal machine,1
+MDAFR_00084,hair removal machine,1
+MDAFR_00085,hair removal machine,1
+MDAFR_00086,hair removal machine,1
+MDAFR_00087,hair removal machine,1
+MDAFR_00088,hair removal machine,1
+MDAFR_00089,Hair tonic,1
+MDAFR_00090,Hair tonic,1
+MDAFR_00091,Hair tonic,1
+MDAFR_00092,hair removal ,1
+MDAFR_00093,hair removal ,1
+MDAFR_00094,airpods,1
+MDAFR_00095,airpods,1
+MDAFR_00096,airpods,1
+MDAFR_00097,airpods,1
+MDAFR_00098,airpods,1
+MDAFR_00099,airpods,1
+MDAFR_00100,vegetables-chopper,1
+MDAFR_00101,vegetables-chopper,1
+MDAFR_00102,vegetables-chopper,1
+MDAFR_00103,vegetables-chopper,1
+MDAFR_00104,Mixer,1
+MDAFR_00105,Mixer,1
+MDAFR_00106,Mixer,1
+MDAFR_00107,Mixer,1
+MDAFR_00108,Mixer,1
+MDAFR_00109,Mixer,1
+MDAFR_00110,Mixer,1
+MDAFR_00111,Mixer,1
+MDAFR_00112,Heater,1
+MDAFR_00113,Heater,1
+MDAFR_00114,Heater,1
+MDAFR_00115,Mixer,1
+MDAFR_00116,airpods,1
+MDAFR_00117,airpods,1
+MDAFR_00118,airpods,1
+MDAFR_00119,airpods,1
+MDAFR_00120,airpods,1
+MDAFR_00121,airpods,1
+MDAFR_00122,airpods,1
+MDAFR_00123,airpods,1
+MDAFR_00124,airpods,1
+MDAFR_00125,airpods,1
+MDAFR_00126,airpods,1
+MDAFR_00127,Mixer,1
+MDAFR_00128,Chopper machine,1
+MDAFR_00129,Chopper machine,1
+MDAFR_00130,Chopper machine,1
+MDAFR_00131,Chopper machine,1
+MDAFR_00132,Chopper machine,1
+MDAFR_00133,Chopper machine,1
+MDAFR_00134,Chopper machine,1
+MDAFR_00135,Chopper machine,1
+MDAFR_00136,Chopper machine,1
+MDAFR_00137,Chopper machine,1
+MDAFR_00138,Chopper machine,1
+MDAFR_00139,Chopper machine,1
+MDAFR_00140,Chopper machine,1
+MDAFR_00141,Chopper machine,1
+MDAFR_00142,Chopper machine,1
+MDAFR_00143,Mixer,1
+MDAFR_00144,Mixer,1
+MDAFR_00145,Heater,1
+MDAFR_00146,Heater,1
+MDAFR_00147,Heater,1
+MDAFR_00148,Heater,1
+MDAFR_00149,frying pan,1
+MDAFR_00150,frying pan,1
+MDAFR_00151,hair removal machine,1
+MDAFR_00152,Mixer,1
+MDAFR_00153,hair removal machine,1
+MDAFR_00154,Mixer,1
+MDAFR_00155,Mixer,1
+MDAFR_00156,hair removal machine,1
+MDAFR_00157,hair removal machine,1
+MDAFR_00158,Mixer,1
+MDAFR_00159,hair removal machine,1
+MDAFR_00160,Mixer,1
+MDAFR_00161,Mixer,1
+MDAFR_00162,hair removal machine,1
+MDAFR_00163,Mixer,1
+MDAFR_00164,hair removal machine,1
+MDAFR_00165,Mixer,1
+MDAFR_00166,hair removal machine,1
+MDAFR_00167,Mixer,1
+MDAFR_00168,hair trimmer,1
+MDAFR_00169,Mixer,1
+MDAFR_00170,hair removal machine,1
+MDAFR_00171,Mixer,1
+MDAFR_00172,hair removal machine,1
+MDAFR_00173,Mixer,1
+MDAFR_00174,hair removal machine,1
+MDAFR_00175,Mixer,1
+MDAFR_00176,hair removal machine,1
+MDAFR_00177,hair removal machine,1
+MDAFR_00178,hair removal machine,1
+MDAFR_00179,Mixer,1
+MDAFR_00180,hair removal machine,1
+MDAFR_00181,hair trimmer,1
+MDAFR_00182,Mixer,1
+MDAFR_00183,hair removal machine,1
+MDAFR_00184,Mixer,1
+MDAFR_00185,hair removal machine,1
+MDAFR_00186,hair removal machine,1
+MDAFR_00187,Mixer,1
+MDAFR_00188,hair trimmer,1
+MDAFR_00189,Mixer,1
+MDAFR_00190,hair removal machine,1
+MDAFR_00191,Mixer,1
+MDAFR_00192,hair removal machine,1
+MDAFR_00193,hair removal machine,1
+MDAFR_00194,Mixer,1
+MDAFR_00195,hair removal machine,1
+MDAFR_00196,Mixer,1
+MDAFR_00197,hair removal machine,1
+MDAFR_00198,hair removal machine,1
+MDAFR_00199,Mixer,1
+MDAFR_00200,hair removal machine,1
+MDAFR_00201,Mixer,1
+MDAFR_00202,hair trimmer,1
+MDAFR_00203,Mixer,1
+MDAFR_00204,Mixer,1
+MDAFR_00205,hair removal machine,1
+MDAFR_00206,hair removal machine,1
+MDAFR_00207,Mixer,1
+MDAFR_00208,hair removal machine,1
+MDAFR_00209,Mixer,1
+MDAFR_00210,hair removal machine,1
+MDAFR_00211,hair removal machine,1
+MDAFR_00212,hair removal machine,1
+MDAFR_00213,hair removal machine,1
+MDAFR_00214,hair removal machine,1
+MDAFR_00215,Mixer,1
+MDAFR_00216,Mixer,1
+MDAFR_00217,Mixer,1
+MDAFR_00218,Mixer,1
+MDAFR_00219,Mixer,1
+MDAFR_00220,hair removal machine,1
+MDAFR_00221,Mixer,1
+MDAFR_00222,hair removal machine,1
+MDAFR_00223,Mixer,1
+MDAFR_00224,hair trimmer,1
+MDAFR_00225,hair trimmer,1
+MDAFR_00226,Mixer,1
+MDAFR_00227,hair trimmer,1
+MDAFR_00228,hair trimmer,1
+MDAFR_00229,Mixer,1
+MDAFR_00230,Mixer,1
+MDAFR_00231,hair trimmer,1
+MDAFR_00232,Mixer,1
+MDAFR_00233,hair trimmer,1
+MDAFR_00234,Mixer,1
+MDAFR_00235,hair trimmer,1
+MDAFR_00236,airpods,1
+MDAFR_00237,Mixer,1
+MDAFR_00238,Mixer,1
+MDAFR_00239,Mixer,1
+MDAFR_00240,Mixer,1
+MDAFR_00241,Mixer,1
+MDAFR_00242,hair trimmer,1
+MDAFR_00243,Mixer,1
+MDAFR_00244,hair trimmer,1
+MDAFR_00245,Mixer,1
+MDAFR_00246,Mixer,1
+MDAFR_00247,Mixer,1
+MDAFR_00248,hair trimmer,1
+MDAFR_00249,hair removal machine,1
+MDAFR_00250,Mixer,1
+MDAFR_00251,hair removal machine,1
+MDAFR_00252,Mixer,1
+MDAFR_00253,Mixer,1
+MDAFR_00254,hair removal machine,1
+MDAFR_00255,hair removal machine,1
+MDAFR_00256,Mixer,1
+MDAFR_00257,hair removal machine,1
+MDAFR_00258,hair removal machine,1
+MDAFR_00259,hair removal machine,1
+MDAFR_00260,Mixer,1
+MDAFR_00261,Mixer,1
+MDAFR_00262,Mixer,1
+MDAFR_00263,Mixer,1
+MDAFR_00264,hair removal machine,1
+MDAFR_00265,Mixer,1
+MDAFR_00266,airpods,1
+MDAFR_00267,airpods,1
+MDAFR_00268,airpods,1
+MDAFR_00269,airpods,1
+MDAFR_00270,airpods,1
+MDAFR_00271,airpods,1
+MDAFR_00272,Mixer,1
+MDAFR_00273,airpods,1
+MDAFR_00274,hair removal machine,1
+MDAFR_00275,airpods,1
+MDAFR_00276,airpods,1
+MDAFR_00277,airpods,1
+MDAFR_00278,airpods,1
+MDAFR_00279,airpods,1
+MDAFR_00280,airpods,1
+MDAFR_00281,airpods,1
+MDAFR_00282,airpods,1
+MDAFR_00283,airpods,1
+MDAFR_00284,airpods,1
+MDAFR_00285,airpods,1
+MDAFR_00286,airpods,1
+MDAFR_00287,airpods,1
+MDAFR_00288,airpods,1
+MDAFR_00289,airpods,1
+MDAFR_00290,airpods,1
+MDAFR_00291,airpods,1
+MDAFR_00292,airpods,1
+MDAFR_00293,Mixer,1
+MDAFR_00294,Mixer,1
+MDAFR_00295,airpods,1
+MDAFR_00296,airpods,1
+MDAFR_00297,Mixer,1
+MDAFR_00298,hair trimmer,1
+MDAFR_00299,hair trimmer,1
+MDAFR_00300,Mixer,1
+MDAFR_00301,hair removal machine,0
+MDAFR_00302,hair removal machine,0
+MDAFR_00303,hair removal machine,0
+MDAFR_00304,hair removal machine,0
+MDAFR_00305,hair removal machine,0
+MDAFR_00306,hair trimmer,0
+MDAFR_00307,hair trimmer,0
+MDAFR_00308,hair trimmer,0
+MDAFR_00309,hair trimmer,0
+MDAFR_00310,hair trimmer,0
+MDAFR_00311,hair trimmer,0
+MDAFR_00312,hair trimmer,0
+MDAFR_00313,hair trimmer,0
+MDAFR_00314,hair trimmer,0
+MDAFR_00315,hair trimmer,0
+MDAFR_00316,hair trimmer,0
+MDAFR_00317,hair trimmer,0
+MDAFR_00318,hair trimmer,0
+MDAFR_00319,hair trimmer,0
+MDAFR_00320,hair trimmer,0
+MDAFR_00321,hair trimmer,0
+MDAFR_00322,hair trimmer,0
+MDAFR_00323,hair trimmer,0
+MDAFR_00324,Mixer,0
+MDAFR_00325,Mixer,0
+MDAFR_00326,Mixer,0
+MDAFR_00327,Mixer,0
+MDAFR_00328,hair trimmer,0
+MDAFR_00329,hair trimmer,0
+MDAFR_00330,hair trimmer,0
+MDAFR_00331,hair trimmer,0
+MDAFR_00332,hair trimmer,0
+MDAFR_00333,hair trimmer,0
+MDAFR_00334,hair trimmer,0
+MDAFR_00335,hair trimmer,0
+MDAFR_00336,hair trimmer,0
+MDAFR_00337,hair trimmer,0
+MDAFR_00338,hair trimmer,0
+MDAFR_00339,hair trimmer,0
+MDAFR_00340,hair trimmer,0
+MDAFR_00341,hair trimmer,0
+MDAFR_00342,hair trimmer,0
+MDAFR_00343,hair trimmer,0
+MDAFR_00344,hair trimmer,0
+MDAFR_00345,hair trimmer,0
+MDAFR_00346,hair trimmer,0
+MDAFR_00347,hair trimmer,0
+MDAFR_00348,hair trimmer,0
+MDAFR_00349,hair trimmer,0
+MDAFR_00350,hair trimmer,0
+MDAFR_00351,hair trimmer,0
+MDAFR_00352,hair trimmer,0
+MDAFR_00353,hair trimmer,0
+MDAFR_00354,hair trimmer,0
+MDAFR_00355,hair trimmer,0
+MDAFR_00356,hair trimmer,0
+MDAFR_00357,hair trimmer,0
+MDAFR_00358,hair trimmer,0
+MDAFR_00359,hair trimmer,0
+MDAFR_00360,hair trimmer,0
+MDAFR_00361,hair trimmer,0
+MDAFR_00362,Mixer,0
+MDAFR_00363,Mixer,0
+MDAFR_00364,Mixer,0
+MDAFR_00365,Mixer,0
+MDAFR_00366,Mixer,0
+MDAFR_00367,Mixer,0
+MDAFR_00368,Mixer,0
+MDAFR_00369,Mixer,0
+MDAFR_00370,Mixer,0
+MDAFR_00371,Mixer,0
+MDAFR_00372,Mixer,0
+MDAFR_00373,Mixer,0
+MDAFR_00374,Mixer,0
+MDAFR_00375,Mixer,0
+MDAFR_00376,Mixer,0
+MDAFR_00377,Mixer,0
+MDAFR_00378,Mixer,0
+MDAFR_00379,Mixer,0
+MDAFR_00380,Mixer,0
+MDAFR_00381,Mixer,0
+MDAFR_00382,Mixer,0
+MDAFR_00383,Mixer,0
+MDAFR_00384,Mixer,0
+MDAFR_00385,Mixer,0
+MDAFR_00386,Mixer,0
+MDAFR_00387,Mixer,0
+MDAFR_00388,Mixer,0
+MDAFR_00389,Mixer,0
+MDAFR_00390,Mixer,0
+MDAFR_00391,Mixer,0
+MDAFR_00392,Mixer,0
+MDAFR_00393,hair removal machine,0
+MDAFR_00394,hair removal machine,0
+MDAFR_00395,hair removal machine,0
+MDAFR_00396,hair removal machine,0
+MDAFR_00397,hair removal machine,0
+MDAFR_00398,hair removal machine,0
+MDAFR_00399,hair removal machine,0
+MDAFR_00400,hair removal machine,0
+MDAFR_00401,hair removal machine,0
+MDAFR_00402,hair removal machine,0
+MDAFR_00403,hair removal machine,0
+MDAFR_00404,hair removal machine,0
+MDAFR_00405,hair removal machine,0
+MDAFR_00406,hair removal machine,0
+MDAFR_00407,hair removal machine,0
+MDAFR_00408,hair removal machine,0
+MDAFR_00409,hair removal machine,0
+MDAFR_00410,hair removal machine,0
+MDAFR_00411,hair removal machine,0
+MDAFR_00412,hair removal machine,0
+MDAFR_00413,hair removal machine,0
+MDAFR_00414,hair removal machine,0
+MDAFR_00415,hair removal machine,0
+MDAFR_00416,hair removal machine,0
+MDAFR_00417,hair removal machine,0
+MDAFR_00418,hair removal machine,0
+MDAFR_00419,hair removal machine,0
+MDAFR_00420,hair removal machine,0
+MDAFR_00421,hair removal machine,0
+MDAFR_00422,hair removal machine,0
+MDAFR_00423,hair removal machine,0
+MDAFR_00424,hair removal machine,0
+MDAFR_00425,hair removal machine,0
+MDAFR_00426,hair removal machine,0
+MDAFR_00427,hair removal machine,0
+MDAFR_00428,hair trimmer,0
+MDAFR_00429,hair trimmer,0
+MDAFR_00430,hair trimmer,0
+MDAFR_00431,hair trimmer,0
+MDAFR_00432,hair trimmer,0
+MDAFR_00433,hair trimmer,0
+MDAFR_00434,hair trimmer,0
+MDAFR_00435,hair trimmer,0
+MDAFR_00436,hair trimmer,0
+MDAFR_00437,hair trimmer,0
+MDAFR_00438,hair trimmer,0
+MDAFR_00439,hair trimmer,0
+MDAFR_00440,hair trimmer,0
+MDAFR_00441,hair trimmer,0
+MDAFR_00442,hair trimmer,0
+MDAFR_00443,hair trimmer,0
+MDAFR_00444,hair trimmer,0
+MDAFR_00445,hair trimmer,0
+MDAFR_00446,hair trimmer,0
+MDAFR_00447,hair trimmer,0
+MDAFR_00448,hair trimmer,0
+MDAFR_00449,hair trimmer,0
+MDAFR_00450,hair trimmer,0
+MDAFR_00451,hair trimmer,0
+MDAFR_00452,hair trimmer,0
+MDAFR_00453,hair trimmer,0
+MDAFR_00454,hair trimmer,0
+MDAFR_00455,hair trimmer,0
+MDAFR_00456,hair trimmer,0
+MDAFR_00457,hair trimmer,0
+MDAFR_00458,hair trimmer,0
+MDAFR_00459,hair trimmer,0
+MDAFR_00460,hair trimmer,0
+MDAFR_00461,hair trimmer,0
+MDAFR_00462,hair trimmer,0
+MDAFR_00463,hair trimmer,0
+MDAFR_00464,hair trimmer,0
+MDAFR_00465,hair trimmer,0
+MDAFR_00466,hair trimmer,0
+MDAFR_00467,hair trimmer,0
+MDAFR_00468,hair trimmer,0
+MDAFR_00469,hair trimmer,0
+MDAFR_00470,hair trimmer,0
+MDAFR_00471,hair trimmer,0
+MDAFR_00472,hair trimmer,0
+MDAFR_00473,hair trimmer,0
+MDAFR_00474,hair trimmer,0
+MDAFR_00475,hair trimmer,0
+MDAFR_00476,hair trimmer,0
+MDAFR_00477,hair trimmer,0
+MDAFR_00478,hair trimmer,0
+MDAFR_00479,hair trimmer,0
+MDAFR_00480,hair trimmer,0
+MDAFR_00481,hair trimmer,0
+MDAFR_00482,hair trimmer,0
+MDAFR_00483,hair trimmer,0
+MDAFR_00484,hair trimmer,0
+MDAFR_00485,hair trimmer,0
+MDAFR_00486,hair trimmer,0
+MDAFR_00487,hair trimmer,0
+MDAFR_00488,hair trimmer,0
+MDAFR_00489,hair trimmer,0
+MDAFR_00490,hair trimmer,0
+MDAFR_00491,hair trimmer,0
+MDAFR_00492,hair trimmer,0
+MDAFR_00493,hair trimmer,0
+MDAFR_00494,hair trimmer,0
+MDAFR_00495,hair trimmer,0
+MDAFR_00496,hair trimmer,0
+MDAFR_00497,hair trimmer,0
+MDAFR_00498,hair trimmer,0
+MDAFR_00499,hair trimmer,0
+MDAFR_00500,hair trimmer,0
+MDAFR_00501,hair trimmer,0
+MDAFR_00502,hair trimmer,0
+MDAFR_00503,hair trimmer,0
+MDAFR_00504,hair trimmer,0
+MDAFR_00505,hair trimmer,0
+MDAFR_00506,hair trimmer,0
+MDAFR_00507,hair trimmer,0
+MDAFR_00508,hair trimmer,0
+MDAFR_00509,hair trimmer,0
+MDAFR_00510,hair trimmer,0
+MDAFR_00511,hair trimmer,0
+MDAFR_00512,hair trimmer,0
+MDAFR_00513,hair trimmer,0
+MDAFR_00514,hair trimmer,0
+MDAFR_00515,hair trimmer,0
+MDAFR_00516,hair trimmer,0
+MDAFR_00517,hair trimmer,0
+MDAFR_00518,hair trimmer,0
+MDAFR_00519,hair trimmer,0
+MDAFR_00520,hair trimmer,0
+MDAFR_00521,hair trimmer,0
+MDAFR_00522,hair trimmer,0
+MDAFR_00523,hair trimmer,0
+MDAFR_00524,hair trimmer,0
+MDAFR_00525,hair trimmer,0
+MDAFR_00526,hair trimmer,0
+MDAFR_00527,hair trimmer,0
+MDAFR_00528,hair trimmer,0
+MDAFR_00529,hair trimmer,0
+MDAFR_00530,hair trimmer,0
+MDAFR_00531,hair trimmer,0
+MDAFR_00532,hair trimmer,0
+MDAFR_00533,hair trimmer,0
+MDAFR_00534,hair trimmer,0
+MDAFR_00535,hair trimmer,0
+MDAFR_00536,hair trimmer,0
+MDAFR_00537,hair trimmer,0
+MDAFR_00538,hair trimmer,0
+MDAFR_00539,airpods,0
+MDAFR_00540,airpods,0
+MDAFR_00541,airpods,0
+MDAFR_00542,airpods,0
+MDAFR_00543,airpods,0
+MDAFR_00544,airpods,0
+MDAFR_00545,airpods,0
+MDAFR_00546,airpods,0
+MDAFR_00547,airpods,0
+MDAFR_00548,airpods,0
+MDAFR_00549,airpods,0
+MDAFR_00550,airpods,0
+MDAFR_00551,airpods,0
+MDAFR_00552,airpods,0
+MDAFR_00553,airpods,0
+MDAFR_00554,airpods,0
+MDAFR_00555,airpods,0
+MDAFR_00556,airpods,0
+MDAFR_00557,airpods,0
+MDAFR_00558,airpods,0
+MDAFR_00559,airpods,0
+MDAFR_00560,airpods,0
+MDAFR_00561,airpods,0
+MDAFR_00562,airpods,0
+MDAFR_00563,airpods,0
+MDAFR_00564,airpods,0
+MDAFR_00565,airpods,0
+MDAFR_00566,airpods,0
+MDAFR_00567,airpods,0
+MDAFR_00568,airpods,0
+MDAFR_00569,airpods,0
+MDAFR_00570,airpods,0
+MDAFR_00571,airpods,0
+MDAFR_00572,hair trimmer,0
+MDAFR_00573,hair trimmer,0
+MDAFR_00574,hair trimmer,0
+MDAFR_00575,hair trimmer,0
+MDAFR_00576,hair trimmer,0
+MDAFR_00577,hair trimmer,0
+MDAFR_00578,hair trimmer,0
+MDAFR_00579,hair trimmer,0
+MDAFR_00580,hair trimmer,0
+MDAFR_00581,hair trimmer,0
+MDAFR_00582,hair trimmer,0
+MDAFR_00583,hair trimmer,0
+MDAFR_00584,hair trimmer,0
+MDAFR_00585,hair trimmer,0
+MDAFR_00586,hair trimmer,0
+MDAFR_00587,hair trimmer,0
+MDAFR_00588,hair trimmer,0
+MDAFR_00589,hair trimmer,0
+MDAFR_00590,hair trimmer,0
+MDAFR_00591,hair trimmer,0
+MDAFR_00592,hair trimmer,0
+MDAFR_00593,hair trimmer,0
+MDAFR_00594,hair trimmer,0
+MDAFR_00595,hair trimmer,0
+MDAFR_00596,hair trimmer,0
+MDAFR_00597,hair trimmer,0
+MDAFR_00598,hair trimmer,0
+MDAFR_00599,hair trimmer,0
+MDAFR_00600,hair trimmer,0
