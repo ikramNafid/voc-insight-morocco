@@ -33,7 +33,7 @@ export function Shell({ nav, header, footer, tone, children }: { nav: NavItem[];
           <button className="rounded p-1.5 text-slate-600 hover:bg-slate-100 lg:hidden" onClick={() => setOpen(true)} aria-label="Ouvrir le menu"><Menu className="h-5 w-5" /></button>
           {header}
         </header>
-        <main className="mx-auto max-w-[1520px] px-4 py-6 sm:px-6 lg:px-8">{children}</main>
+        <main className="mx-auto max-w-[1280px] px-4 py-6 sm:px-6">{children}</main>
       </div>
     </div>
   );

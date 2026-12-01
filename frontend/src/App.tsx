@@ -9,6 +9,7 @@ import Dashboard from "@/pages/Dashboard";
 import DataSources from "@/pages/DataSources";
 import Connectors from "@/pages/Connectors";
 import FeedbackExplorer from "@/pages/FeedbackExplorer";
+import Reviews from "@/pages/Reviews";
 import NlpPage from "@/pages/Nlp";
 import Recommendations from "@/pages/Recommendations";
 import HistoryPage from "@/pages/History";
@@ -30,6 +31,7 @@ export default function App() {
         <Route element={<CompanyLayout />}>
           <Route index element={<Dashboard />} />
           <Route path="feedbacks" element={<FeedbackExplorer />} />
+          <Route path="reviews" element={<Reviews />} />
           <Route path="data-sources" element={<DataSources />} />
           <Route path="connectors" element={<Connectors />} />
           <Route path="nlp" element={<NlpPage />} />

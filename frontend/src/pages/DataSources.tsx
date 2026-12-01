@@ -8,7 +8,16 @@ import type { ImportJob } from "@/types";
 import { errMsg, fmtDateTime, SOURCE_LABEL } from "@/utils/format";
 
 interface UploadRes { job: ImportJob; columns: string[]; detected_mapping: Record<string, string | null>; preview: Record<string, string>[]; info: { warning?: string; ocr_pages?: number } }
-const FIELDS: { k: string; l: string; req?: boolean }[] = [{ k: "text", l: "Texte du feedback", req: true }, { k: "date", l: "Date" }, { k: "source", l: "Source" }, { k: "rating", l: "Note" }, { k: "language", l: "Langue (information)" }];
+const FIELDS: { k: string; l: string; req?: boolean }[] = [
+  { k: "text", l: "Texte du feedback", req: true },
+  { k: "date", l: "Date" },
+  { k: "source", l: "Source" },
+  { k: "rating", l: "Note" },
+  { k: "author", l: "Auteur" },
+  { k: "external_id", l: "ID externe (déduplication)" },
+  { k: "business_name", l: "Établissement" },
+  { k: "language", l: "Langue (information)" },
+];
 const STATUS_FR: Record<string, string> = { pending: "En attente", processing: "En cours", completed: "Terminé", failed: "Échec" };
 
 function JobDetail({ id, onClose }: { id: number; onClose: () => void }) {

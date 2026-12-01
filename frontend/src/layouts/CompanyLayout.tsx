@@ -1,6 +1,6 @@
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import { BarChart3, Bell, Database, Lightbulb, History, LayoutDashboard, LogOut, MessageSquareText, Plug, Settings, Sparkles } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { BarChart3, Bell, Database, History, LayoutDashboard, Lightbulb, LogOut, MessageSquareText, Plug, Settings, Sparkles, Star } from "lucide-react";
+import { useState } from "react";
 import { Outlet } from "react-router-dom";
 import { CompanyLogo } from "@/components/CompanyLogo";
 import { Badge } from "@/components/ui";
@@ -12,6 +12,7 @@ import { Shell, type NavItem } from "./Shell";
 const NAV: NavItem[] = [
   { to: "/app", label: "Tableau de bord", icon: <LayoutDashboard className="h-4 w-4" />, end: true },
   { to: "/app/feedbacks", label: "Feedback Explorer", icon: <MessageSquareText className="h-4 w-4" /> },
+  { to: "/app/reviews", label: "Avis clients", icon: <Star className="h-4 w-4" /> },
   { to: "/app/data-sources", label: "Data Sources", icon: <Database className="h-4 w-4" /> },
   { to: "/app/connectors", label: "Connecteurs", icon: <Plug className="h-4 w-4" /> },
   { to: "/app/nlp", label: "Analyse NLP", icon: <Sparkles className="h-4 w-4" /> },
@@ -26,17 +27,8 @@ function Bell_() {
   const [open, setOpen] = useState(false);
   const { data } = useQuery({ queryKey: ["notifs"], queryFn: () => get<Notif[]>("/companies/notifications"), refetchInterval: 30000 });
   const unread = data?.filter((n) => !n.read).length || 0;
-  const box = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    if (!open) return;
-    const away = (e: MouseEvent) => { if (box.current && !box.current.contains(e.target as Node)) setOpen(false); };
-    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(false); };
-    document.addEventListener("mousedown", away);
-    document.addEventListener("keydown", esc);
-    return () => { document.removeEventListener("mousedown", away); document.removeEventListener("keydown", esc); };
-  }, [open]);
   return (
-    <div className="relative" ref={box}>
+    <div className="relative">
       <button className="relative rounded-md p-2 text-slate-600 hover:bg-slate-100" aria-label="Notifications" onClick={() => setOpen(!open)}>
         <Bell className="h-[18px] w-[18px]" />{unread > 0 && <span className="absolute right-1 top-1 h-2 w-2 rounded-full bg-neg" />}
       </button>

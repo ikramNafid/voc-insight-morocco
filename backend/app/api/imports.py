@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from fastapi import APIRouter, BackgroundTasks, Depends, File, HTTPException, UploadFile
-from sqlalchemy import select
+from sqlalchemy import and_, select
 from sqlalchemy.orm import Session
 
 from app.api.deps import Ctx, get_ctx, require_role
@@ -79,14 +79,51 @@ def _process(job_id: int, mapping: dict, default_source: str, run: bool):
         db.commit()
         df, _ = extract(job.file_type, _path(job).read_bytes())
         res = clean_dataframe(df, mapping, default_source)
-        existing = set(db.scalars(select(Feedback.text_hash).where(Feedback.company_id == job.company_id)))
+        existing_hashes = set(db.scalars(select(Feedback.text_hash).where(Feedback.company_id == job.company_id, Feedback.text_hash.is_not(None))))
+        existing_ext = set(
+            (s, e)
+            for s, e in db.execute(
+                select(Feedback.source, Feedback.external_id).where(
+                    Feedback.company_id == job.company_id,
+                    Feedback.external_id.is_not(None),
+                )
+            ).all()
+        )
         imported = dup_db = 0
         for r in res.rows:
-            if r["text_hash"] in existing:
+            src = r.get("source") or default_source
+            ext_id = (r.get("external_id") or "").strip() or None
+            text_h = r.get("text_hash")
+
+            if ext_id and (src, ext_id) in existing_ext:
                 dup_db += 1
                 continue
-            existing.add(r["text_hash"])
-            db.add(Feedback(company_id=job.company_id, import_job_id=job.id, status="pending", **{k: v for k, v in r.items() if k != "language"}))
+            # Pour les imports manuels, la contrainte unique partielle est sur (company_id,text_hash).
+            if src == "manual" and text_h in existing_hashes:
+                dup_db += 1
+                continue
+            # Pour les imports externes sans external_id, éviter doublons évidents par hash.
+            if src != "manual" and not ext_id and text_h in existing_hashes:
+                dup_db += 1
+                continue
+
+            if ext_id:
+                existing_ext.add((src, ext_id))
+            if text_h:
+                existing_hashes.add(text_h)
+            db.add(Feedback(
+                company_id=job.company_id,
+                import_job_id=job.id,
+                status="pending",
+                original_text=r["original_text"],
+                text_hash=text_h,
+                feedback_date=r.get("feedback_date"),
+                source=src,
+                rating=r.get("rating"),
+                author_name=r.get("author_name"),
+                external_id=ext_id,
+                business_id=r.get("business_name") or r.get("business_id"),
+            ))
             imported += 1
         job.imported, job.duplicates, job.rejected = imported, res.duplicates_in_file + dup_db, len(res.rejected)
         job.report = {**(job.report or {}), "mapping": mapping, "stats": {**res.stats, "duplicates_in_db": dup_db},
@@ -115,7 +152,7 @@ def confirm(job_id: int, data: ConfirmImportIn, bg: BackgroundTasks, ctx: Ctx = 
         raise HTTPException(409, "Cet import a déjà été traité")
     if not data.mapping.get("text"):
         raise HTTPException(422, "Sélectionnez la colonne contenant le texte")
-    if data.default_source not in ("manual", "google_maps", "facebook", "instagram", "tiktok"):
+    if data.default_source not in ("manual", "google_maps", "facebook", "instagram", "tiktok", "apify_google_maps"):
         raise HTTPException(422, "Source invalide")
     job.status = "processing"
     ctx.db.commit()

@@ -64,7 +64,7 @@ Conservés séparément : texte original, texte normalisé, langue, résultats, 
 Déposez les poids dans `backend/app/nlp/weights/<tâche>/` (+ `metadata.json`), puis *Admin → Modèles → Recharger les poids* (sans redémarrage). Procédure complète : `docs/NLP.md`.
 
 ## 13. Connecteurs externes
-Facebook, Instagram, Google Maps, TikTok : architecture, écrans et documentation prêts ; **aucune connexion n'est simulée** et la synchronisation n'est pas implémentée. Voir `docs/CONNECTORS.md`.
+**Google Business Profile** : connecteur opérationnel (OAuth 2.0, sélection des établissements, collecte paginée des avis, normalisation, déduplication, chiffrement des jetons). Il reste soumis à l'**approbation de Google** et à la configuration de `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET`. Facebook, Instagram et TikTok restent non implémentés et désactivés dans l'interface. **Aucune connexion n'est simulée.** Voir `docs/CONNECTORS.md`.
 
 ## Tests
 ```bash

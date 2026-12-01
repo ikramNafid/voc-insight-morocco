@@ -129,3 +129,27 @@ class AdminCompanyUpdate(BaseModel):
     name: str | None = None
     sector: str | None = None
     is_active: bool | None = None
+
+
+class ConnectorSyncIn(BaseModel):
+    run_analysis: bool = True
+
+
+class LocationSelectIn(BaseModel):
+    selected: bool = True
+
+
+class GooglePlacesSearchIn(BaseModel):
+    query: str = Field(min_length=1, max_length=200)
+    city: str | None = Field(default=None, max_length=120)
+    language_code: str = Field(default="fr", min_length=2, max_length=10)
+    region_code: str = Field(default="MA", min_length=2, max_length=10)
+    max_results: int = Field(default=10, ge=1, le=20)
+
+
+class ApifyRunIn(BaseModel):
+    url: str = Field(min_length=1, max_length=1000)
+    max_reviews: int = Field(default=5, ge=1, le=5)
+    reviews_sort: str = Field(default="newest", max_length=30)
+    language: str = Field(default="fr", min_length=2, max_length=10)
+    include_personal_data: bool = False

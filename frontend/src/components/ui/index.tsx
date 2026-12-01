@@ -62,7 +62,7 @@ const badgeTone: Record<string, string> = {
 export const Badge = ({ tone = "gray", className, ...p }: React.HTMLAttributes<HTMLSpanElement> & { tone?: string }) => (
   <span className={cn("inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium", badgeTone[tone] || badgeTone.gray, className)} {...p} />
 );
-export const statusTone = (s: string) => ({ completed: "positive", analyzed: "positive", ok: "positive", active: "positive", failed: "negative", down: "negative", processing: "warn", running: "warn", pending: "warn", baseline: "warn", trained: "positive", not_configured: "gray", fit_on_demand: "brand" } as Record<string, string>)[s] || "gray";
+export const statusTone = (s: string) => ({ completed: "positive", analyzed: "positive", ok: "positive", active: "positive", connected: "positive", failed: "negative", error: "negative", down: "negative", expired: "negative", processing: "warn", running: "warn", syncing: "warn", pending: "warn", baseline: "warn", trained: "positive", not_configured: "gray", not_connected: "gray", fit_on_demand: "brand" } as Record<string, string>)[s] || "gray";
 
 export const Spinner = ({ label = "Chargement…" }: { label?: string }) => (
   <div className="flex items-center justify-center gap-2 py-16 text-sm text-slate-500" role="status"><Loader2 className="h-4 w-4 animate-spin" />{label}</div>

@@ -37,7 +37,8 @@ def run_analysis(db: Session, company_id: int, user_id: int | None = None, reana
         absa = registry.absa(cfg)
         sp = registry.sentiment()
         run.model_versions = {d["task"]: f'{d["name"]}@{d["version"]} ({d["status"]})' for d in registry.describe()}
-        q = select(Feedback).where(Feedback.company_id == company_id)
+        # Les avis « note seule » (sans commentaire) n'ont pas de texte à analyser.
+        q = select(Feedback).where(Feedback.company_id == company_id, Feedback.status != "no_text")
         if not reanalyze:
             q = q.where(Feedback.status != "analyzed")
         feedbacks = db.scalars(q).all()

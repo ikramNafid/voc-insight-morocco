@@ -1,6 +1,6 @@
 from datetime import datetime, timezone
 
-from sqlalchemy import JSON, Boolean, DateTime, Float, ForeignKey, Index, Integer, String, Text, UniqueConstraint
+from sqlalchemy import JSON, Boolean, DateTime, Float, ForeignKey, Index, Integer, String, Text, UniqueConstraint, text
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.core.db import Base
@@ -87,6 +87,76 @@ class DataSource(Base):
     __table_args__ = (UniqueConstraint("company_id", "kind"),)
 
 
+class ConnectorCredential(Base):
+    """Jetons OAuth d'un connecteur, chiffrés. Un seul compte par entreprise et par connecteur."""
+    __tablename__ = "connector_credentials"
+    __table_args__ = (UniqueConstraint("company_id", "kind", name="uq_connector_credential_company_kind"),)
+    id: Mapped[int] = mapped_column(primary_key=True)
+    company_id: Mapped[int] = mapped_column(ForeignKey("companies.id", ondelete="CASCADE"), index=True)
+    kind: Mapped[str] = mapped_column(String(30))
+    connected_by_user_id: Mapped[int | None] = mapped_column(ForeignKey("users.id", ondelete="SET NULL"))
+    access_token_enc: Mapped[str] = mapped_column(Text)
+    refresh_token_enc: Mapped[str | None] = mapped_column(Text)
+    token_expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    scopes: Mapped[str | None] = mapped_column(Text)
+    status: Mapped[str] = mapped_column(String(20), default="connected")  # connected / expired
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
+
+
+class DataSourceLocation(Base):
+    """Établissement externe rattaché à une source de données (ex. location Google Business Profile)."""
+    __tablename__ = "data_source_locations"
+    __table_args__ = (UniqueConstraint("data_source_id", "external_id", name="uq_ds_location_external"), Index("ix_ds_location_company", "company_id"))
+    id: Mapped[int] = mapped_column(primary_key=True)
+    company_id: Mapped[int] = mapped_column(ForeignKey("companies.id", ondelete="CASCADE"), index=True)
+    data_source_id: Mapped[int] = mapped_column(ForeignKey("data_sources.id", ondelete="CASCADE"), index=True)
+    external_id: Mapped[str] = mapped_column(String(300))  # ex. accounts/123/locations/456
+    account_id: Mapped[str | None] = mapped_column(String(100))
+    title: Mapped[str] = mapped_column(String(200))
+    address: Mapped[str | None] = mapped_column(String(300))
+    is_selected: Mapped[bool] = mapped_column(Boolean, default=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
+
+
+class ConnectorSyncRun(Base):
+    __tablename__ = "connector_sync_runs"
+    __table_args__ = (
+        # Verrou base : une seule synchronisation "running" par entreprise et connecteur.
+        Index("uq_connector_sync_running", "company_id", "kind", unique=True,
+              postgresql_where=text("status = 'running'"), sqlite_where=text("status = 'running'")),
+        Index("ix_connector_sync_company_started", "company_id", "started_at"),
+    )
+    id: Mapped[int] = mapped_column(primary_key=True)
+    company_id: Mapped[int] = mapped_column(ForeignKey("companies.id", ondelete="CASCADE"), index=True)
+    data_source_id: Mapped[int | None] = mapped_column(ForeignKey("data_sources.id", ondelete="SET NULL"))
+    kind: Mapped[str] = mapped_column(String(30))
+    status: Mapped[str] = mapped_column(String(20), default="running")  # running / completed / failed
+    total_fetched: Mapped[int] = mapped_column(Integer, default=0)
+    imported: Mapped[int] = mapped_column(Integer, default=0)
+    updated: Mapped[int] = mapped_column(Integer, default=0)
+    duplicates: Mapped[int] = mapped_column(Integer, default=0)
+    error: Mapped[str | None] = mapped_column(Text)
+    report: Mapped[dict | None] = mapped_column(JSON)
+    triggered_by: Mapped[int | None] = mapped_column(ForeignKey("users.id", ondelete="SET NULL"))
+    started_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    finished_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+
+
+class OAuthState(Base):
+    """État anti-CSRF à usage unique pour le flux OAuth (stocké haché, jamais en clair)."""
+    __tablename__ = "oauth_states"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    state_hash: Mapped[str] = mapped_column(String(64), unique=True, index=True)
+    company_id: Mapped[int] = mapped_column(ForeignKey("companies.id", ondelete="CASCADE"), index=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"))
+    kind: Mapped[str] = mapped_column(String(30))
+    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    used: Mapped[bool] = mapped_column(Boolean, default=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
 class ImportJob(Base):
     __tablename__ = "import_jobs"
     id: Mapped[int] = mapped_column(primary_key=True)
@@ -109,18 +179,33 @@ class Feedback(Base):
     id: Mapped[int] = mapped_column(primary_key=True)
     company_id: Mapped[int] = mapped_column(ForeignKey("companies.id", ondelete="CASCADE"), index=True)
     import_job_id: Mapped[int | None] = mapped_column(ForeignKey("import_jobs.id", ondelete="SET NULL"))
+    data_source_id: Mapped[int | None] = mapped_column(ForeignKey("data_sources.id", ondelete="SET NULL"), index=True)
+    data_source_location_id: Mapped[int | None] = mapped_column(ForeignKey("data_source_locations.id", ondelete="SET NULL"), index=True)
     source: Mapped[str] = mapped_column(String(30), default="manual")
+    external_id: Mapped[str | None] = mapped_column(String(300), index=True)  # identifiant externe (avis Google, etc.)
+    business_id: Mapped[str | None] = mapped_column(String(300))  # établissement externe (location Google)
+    author_name: Mapped[str | None] = mapped_column(String(200))
     original_text: Mapped[str] = mapped_column(Text)
     cleaned_text: Mapped[str | None] = mapped_column(Text)
     text_hash: Mapped[str] = mapped_column(String(64))
     feedback_date: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), index=True)
     rating: Mapped[float | None] = mapped_column(Float)
     language: Mapped[str | None] = mapped_column(String(20), index=True)
-    status: Mapped[str] = mapped_column(String(20), default="pending")  # pending/analyzed/failed
+    status: Mapped[str] = mapped_column(String(20), default="pending")  # pending/analyzed/failed/no_text
+    source_metadata: Mapped[dict | None] = mapped_column(JSON)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+    location: Mapped["DataSourceLocation | None"] = relationship()
     result: Mapped["AnalysisResult | None"] = relationship(back_populates="feedback", uselist=False, cascade="all, delete-orphan")
     aspects: Mapped[list["FeedbackAspect"]] = relationship(back_populates="feedback", cascade="all, delete-orphan")
-    __table_args__ = (UniqueConstraint("company_id", "text_hash", name="uq_feedback_company_hash"), Index("ix_fb_company_date", "company_id", "feedback_date"))
+    __table_args__ = (
+        Index("ix_fb_company_date", "company_id", "feedback_date"),
+        # Déduplication des imports manuels conservée, sans bloquer deux avis Google identiques.
+        Index("uq_feedback_company_hash_manual", "company_id", "text_hash", unique=True,
+              postgresql_where=text("source = 'manual'"), sqlite_where=text("source = 'manual'")),
+        # Un avis externe n'est stocké qu'une fois par entreprise et par source.
+        Index("uq_feedback_external", "company_id", "source", "external_id", unique=True,
+              postgresql_where=text("external_id IS NOT NULL"), sqlite_where=text("external_id IS NOT NULL")),
+    )
 
 
 class Sentiment(Base):
