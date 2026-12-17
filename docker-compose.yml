@@ -21,11 +21,14 @@ services:
       UPLOAD_DIR: /app/uploads
       CORS_ORIGINS: http://localhost:5173,http://localhost:8081
       FRONTEND_URL: http://localhost:8081
+      APIFY_API_TOKEN: ${APIFY_API_TOKEN:-}
+      APIFY_ACTOR_ID: ${APIFY_ACTOR_ID:-compass~google-maps-reviews-scraper}
     depends_on:
       db: { condition: service_healthy }
     volumes:
       - uploads:/app/uploads
-      - ./backend/app/nlp/weights:/app/app/nlp/weights   # déposez ici vos poids entraînés
+      - ./backend/app/nlp/weights:/app/app/nlp/weights
+      - ./data:/data:ro
     ports: ["8000:8000"]
 
   frontend:
