@@ -1,4 +1,6 @@
+
 name: voc-morocco
+
 services:
   db:
     image: postgres:16-alpine
@@ -6,7 +8,10 @@ services:
       POSTGRES_USER: ${POSTGRES_USER:-voc}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-voc}
       POSTGRES_DB: ${POSTGRES_DB:-voc}
-    volumes: [pgdata:/var/lib/postgresql/data]
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-voc} -d ${POSTGRES_DB:-voc}"]
       interval: 5s
@@ -15,23 +20,28 @@ services:
 
   backend:
     build: ./backend
-    env_file: [.env]
+    env_file:
+      - .env
     environment:
       DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-voc}:${POSTGRES_PASSWORD:-voc}@db:5432/${POSTGRES_DB:-voc}
       UPLOAD_DIR: /app/uploads
       CORS_ORIGINS: http://localhost:5173,http://localhost:8081
       FRONTEND_URL: http://localhost:8081
     depends_on:
-      db: { condition: service_healthy }
+      db:
+        condition: service_healthy
     volumes:
       - uploads:/app/uploads
-      - ./backend/app/nlp/weights:/app/app/nlp/weights   # déposez ici vos poids entraînés
-    ports: ["8000:8000"]
+      - ./backend/app/nlp/weights:/app/app/nlp/weights
+    ports:
+      - "8000:8000"
 
   frontend:
     build: ./frontend
-    depends_on: [backend]
-    ports: ["8081:80"]
+    depends_on:
+      - backend
+    ports:
+      - "8081:80"
 
 volumes:
   pgdata:
