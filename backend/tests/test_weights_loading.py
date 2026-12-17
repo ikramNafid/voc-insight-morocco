@@ -9,11 +9,17 @@ from app.core.config import settings
 from app.nlp.model_loader.loader import registry
 
 
-def test_baseline_without_weights_is_labelled_baseline():
+def test_baseline_without_weights_is_labelled_baseline(tmp_path, monkeypatch):
+    monkeypatch.setattr(settings, "WEIGHTS_DIR", str(tmp_path))
     registry.reload()
-    d = {x["task"]: x for x in registry.describe()}
-    assert d["sentiment"]["status"] == "baseline" and d["sentiment"]["weights_present"] is False
 
+    try:
+        d = {x["task"]: x for x in registry.describe()}
+        assert d["sentiment"]["status"] == "baseline"
+        assert d["sentiment"]["weights_present"] is False
+    finally:
+        monkeypatch.undo()
+        registry.reload()
 
 def test_trained_weights_are_loaded_and_reported(tmp_path, monkeypatch):
     from app.scripts import train_sentiment

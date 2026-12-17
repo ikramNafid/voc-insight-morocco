@@ -1,27 +1,46 @@
+
 name: CI
 on: [push, pull_request]
+
 jobs:
   backend:
     runs-on: ubuntu-latest
     services:
       postgres:
         image: postgres:16
-        env: { POSTGRES_USER: voc, POSTGRES_PASSWORD: voc, POSTGRES_DB: voc_test }
-        ports: ["5432:5432"]
+        env:
+          POSTGRES_USER: voc
+          POSTGRES_PASSWORD: voc
+          POSTGRES_DB: voc_test
+        ports:
+          - "5432:5432"
         options: --health-cmd "pg_isready -U voc" --health-interval 5s --health-retries 10
+
     steps:
       - uses: actions/checkout@v4
+        with:
+          lfs: true
+
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - run: pip install -r backend/requirements.txt
+        with:
+          python-version: "3.12"
+
+      - run: python -m pip install --index-url https://download.pytorch.org/whl/cpu "torch>=2.6.0"
+      - run: python -m pip install -r backend/requirements.txt
+
       - run: cd backend && alembic upgrade head
-        env: { DATABASE_URL: "postgresql+psycopg2://voc:voc@localhost:5432/voc_test" }
+        env:
+          DATABASE_URL: "postgresql+psycopg2://voc:voc@localhost:5432/voc_test"
+
       - run: cd backend && pytest -q
-        env: { VOC_TEST_DATABASE_URL: "postgresql+psycopg2://voc:voc@localhost:5432/voc_test" }
+        env:
+          VOC_TEST_DATABASE_URL: "postgresql+psycopg2://voc:voc@localhost:5432/voc_test"
+
   frontend:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
+        with:
+          node-version: 22
       - run: cd frontend && npm install --no-audit --no-fund && npm test && npm run build
