@@ -3,6 +3,8 @@ ne sont pas configurés, le statut reste `not_configured` et la synchronisation 
 import os
 from dataclasses import dataclass
 
+from app.core.config import settings
+
 
 @dataclass
 class ConnectorSpec:
@@ -15,8 +17,8 @@ class ConnectorSpec:
 
 
 SPECS = {
-    "google_maps": ConnectorSpec("google_maps", "Google Maps (Business Profile)", ["GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET"], ["https://www.googleapis.com/auth/business.manage"],
-                                 "Google Business Profile API — accès soumis à approbation de Google. Voir docs/CONNECTORS.md"),
+    "google_maps": ConnectorSpec("google_maps", "Google Maps (Apify)", ["APIFY_API_TOKEN"], [],
+                                 "Import des avis Google Maps via Apify. La synchronisation automatique reste indisponible."),
     "facebook": ConnectorSpec("facebook", "Facebook Pages", ["META_APP_ID", "META_APP_SECRET"], ["pages_show_list", "pages_read_engagement", "pages_read_user_content"],
                               "Meta Graph API — App Review requis pour les permissions de lecture des commentaires."),
     "instagram": ConnectorSpec("instagram", "Instagram (compte professionnel)", ["META_APP_ID", "META_APP_SECRET"], ["instagram_basic", "instagram_manage_comments"],
@@ -27,4 +29,6 @@ SPECS = {
 
 
 def configured(kind: str) -> bool:
+    if kind == "google_maps":
+        return bool(settings.APIFY_API_TOKEN.strip())
     return all(os.getenv(v) for v in SPECS[kind].env_vars)
