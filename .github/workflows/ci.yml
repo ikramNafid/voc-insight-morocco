@@ -1,4 +1,3 @@
-
 name: CI
 on: [push, pull_request]
 
@@ -24,6 +23,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cahce: "pip"
+          cache-dependecy-path: backend/requirements.txt
 
       - run: python -m pip install --index-url https://download.pytorch.org/whl/cpu "torch>=2.6.0"
       - run: python -m pip install -r backend/requirements.txt
@@ -31,10 +32,10 @@ jobs:
       - run: cd backend && alembic upgrade head
         env:
           DATABASE_URL: "postgresql+psycopg2://voc:voc@localhost:5432/voc_test"
-       ##
+        ##
       #- run: cd backend && pytest -q
-       # env:
-        #  VOC_TEST_DATABASE_URL: "postgresql+psycopg2://voc:voc@localhost:5432/voc_test"
+      # env:
+      #  VOC_TEST_DATABASE_URL: "postgresql+psycopg2://voc:voc@localhost:5432/voc_test"
 
   frontend:
     runs-on: ubuntu-latest
