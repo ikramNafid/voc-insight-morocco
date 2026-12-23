@@ -1,4 +1,3 @@
-import { Route, Routes } from "react-router-dom";
 import { RequireAdmin, RequireCompany, RequireRole } from "@/components/Guards";
 import AdminLayout from "@/layouts/AdminLayout";
 import CompanyLayout from "@/layouts/CompanyLayout";
@@ -9,12 +8,20 @@ import Dashboard from "@/pages/Dashboard";
 import DataSources from "@/pages/DataSources";
 import Connectors from "@/pages/Connectors";
 import FeedbackExplorer from "@/pages/FeedbackExplorer";
-import NlpPage from "@/pages/Nlp";
 import Recommendations from "@/pages/Recommendations";
 import HistoryPage from "@/pages/History";
 import SettingsPage from "@/pages/Settings";
-import { AdminAudit, AdminCompanies, AdminCompanyDetail, AdminDashboard, AdminModels, AdminMonitoring, AdminUsers } from "@/pages/admin/Admin";
+import {
+  AdminAudit,
+  AdminCompanies,
+  AdminCompanyDetail,
+  AdminDashboard,
+  AdminModels,
+  AdminMonitoring,
+  AdminUsers,
+} from "@/pages/admin/Admin";
 import { NotFound } from "@/pages/NotFound";
+import { Navigate, Route, Routes } from "react-router-dom";
 
 export default function App() {
   return (
@@ -32,7 +39,7 @@ export default function App() {
           <Route path="feedbacks" element={<FeedbackExplorer />} />
           <Route path="data-sources" element={<DataSources />} />
           <Route path="connectors" element={<Connectors />} />
-          <Route path="nlp" element={<NlpPage />} />
+          <Route path="nlp" element={<Navigate to="/app" replace />} />
           <Route path="recommendations" element={<Recommendations />} />
           <Route path="history" element={<HistoryPage />} />
           <Route path="settings" element={<SettingsPage />} />
