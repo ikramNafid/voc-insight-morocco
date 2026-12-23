@@ -31,5 +31,11 @@ class Settings(BaseSettings):
     GEMINI_MAX_RETRIES: int = Field(1, ge=0, le=2)
     GEMINI_TEMPERATURE: float = Field(0.3, ge=0.0, le=1.0)
 
+    # Apify
+    APIFY_API_TOKEN: str = ""
+    APIFY_ACTOR_ID: str = "compass~google-maps-reviews-scraper"
+    APIFY_TIMEOUT_SECONDS: int = 300
+    APIFY_POLL_INTERVAL_SECONDS: int = 5
+
 
 settings = Settings()

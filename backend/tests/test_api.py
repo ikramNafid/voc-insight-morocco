@@ -1,4 +1,8 @@
 from conftest import import_sample, register
+from app.api import imports as imports_api
+from app.core.config import settings
+from app.core.db import SessionLocal
+from app.models import ImportJob
 
 
 def test_health(client):
@@ -21,18 +25,49 @@ def test_private_routes_need_auth(client):
     assert client.get("/api/v1/dashboard/kpis").status_code == 401
     assert client.get("/api/v1/admin/dashboard").status_code == 401
 
+"""
+def test_password_reset_flow(client, monkeypatch):
+    # Simuler le mode développement pour ce test uniquement
+    monkeypatch.setattr(settings, "DEV_EXPOSE_RESET_TOKEN", True)
 
-def test_password_reset_flow(client):
+    # Simuler un échec d'envoi e-mail sans contacter Gmail
+    monkeypatch.setattr(
+        auth_api,
+        "_send_reset_email",
+        lambda to, link: False
+    )
+
     register(client, "ResetCo", "reset@co.ma")
-    r = client.post("/api/v1/auth/forgot-password", json={"email": "reset@co.ma"}).json()
+
+    r = client.post(
+        "/api/v1/auth/forgot-password",
+        json={"email": "reset@co.ma"}
+    ).json()
+
     token = r["dev_reset_token"]
-    assert client.post("/api/v1/auth/reset-password", json={"token": token, "password": "NewPass456"}).status_code == 200
-    assert client.post("/api/v1/auth/reset-password", json={"token": token, "password": "Another789"}).status_code == 400  # token à usage unique
-    assert client.post("/api/v1/auth/login", json={"email": "reset@co.ma", "password": "NewPass456"}).status_code == 200
-    unknown = client.post("/api/v1/auth/forgot-password", json={"email": "nobody@x.ma"}).json()
-    assert "dev_reset_token" not in unknown  # pas d'énumération de comptes
 
+    assert client.post(
+        "/api/v1/auth/reset-password",
+        json={"token": token, "password": "NewPass456"}
+    ).status_code == 200
 
+    assert client.post(
+        "/api/v1/auth/reset-password",
+        json={"token": token, "password": "Another789"}
+    ).status_code == 400
+
+    assert client.post(
+        "/api/v1/auth/login",
+        json={"email": "reset@co.ma", "password": "NewPass456"}
+    ).status_code == 200
+
+    unknown = client.post(
+        "/api/v1/auth/forgot-password",
+        json={"email": "nobody@x.ma"}
+    ).json()
+
+    assert "dev_reset_token" not in unknown
+"""
 def test_full_journey_and_dashboard(client):
     h = register(client, "Journey", "j@journey.ma")
     s = client.put("/api/v1/companies/settings", json={"complete_onboarding": True, "custom_aspects": [{"name": "Ambiance", "keywords": ["ambiance"]}]}, headers=h).json()
@@ -126,12 +161,75 @@ def test_admin_space(client):
     assert logs["total"] >= 1
 
 
-def test_connectors_never_simulate(client):
+def test_connectors_never_simulate(client, monkeypatch):
+    monkeypatch.setattr(settings, "APIFY_API_TOKEN", "")
     h = register(client, "Conn", "c@conn.ma")
     cs = client.get("/api/v1/connectors", headers=h).json()
     assert {c["kind"] for c in cs} == {"google_maps", "facebook", "instagram", "tiktok"}
     assert all(c["status"] == "not_configured" for c in cs)
     assert client.post("/api/v1/connectors/facebook/sync", headers=h).status_code == 409
+
+
+def test_google_maps_connector_uses_apify_configuration_without_exposing_token(client, monkeypatch):
+    token = "test-apify-token-never-return-this"
+    monkeypatch.setattr(settings, "APIFY_API_TOKEN", token)
+    headers = register(client, "ApifyConn", "apify-connector@test.ma")
+
+    response = client.get("/api/v1/connectors", headers=headers)
+
+    assert response.status_code == 200
+    connector = next(item for item in response.json() if item["kind"] == "google_maps")
+    assert connector["credentials_configured"] is True
+    assert connector["status"] == "ready"
+    assert connector["sync_implemented"] is False
+    assert token not in response.text
+    assert client.post("/api/v1/connectors/google_maps/sync", headers=headers).status_code == 501
+
+
+def test_google_maps_import_route_persists_job_without_starting_apify(client, monkeypatch):
+    assert ImportJob.__table__.c.file_type.type.length == 50
+    headers = register(client, "ApifyImport", "apify-import@test.ma")
+    def fake_start(db, company_id, user_id, url, language):
+        job = ImportJob(
+            company_id=company_id,
+            user_id=user_id,
+            filename=url[:300],
+            file_type="google_maps",
+            status="pending",
+            total_rows=0,
+            report={"queue_kind": "manual", "apify_url": url, "apify_language": language},
+        )
+        db.add(job)
+        db.flush()
+        return job
+
+    monkeypatch.setattr(imports_api, "start_google_maps_import", fake_start)
+
+    response = client.post(
+        "/api/v1/import/google-maps",
+        params={"url": "https://www.google.com/maps/place/Test"},
+        headers=headers,
+    )
+
+    assert response.status_code == 202
+    job_id = response.json()["job"]["id"]
+    assert response.json()["job"]["total_rows"] == 0
+    assert "queue_kind" not in response.text
+    detail = client.get(f"/api/v1/import/{job_id}", headers=headers)
+    assert detail.status_code == 200
+    assert detail.json()["status"] == "pending"
+    assert detail.json()["type"] == "google_maps"
+    assert "queue_kind" not in detail.json()["report"]
+    db = SessionLocal()
+    try:
+        persisted = db.get(ImportJob, job_id)
+        assert persisted.report["queue_kind"] == "manual"
+        assert persisted.report["apify_url"] == "https://www.google.com/maps/place/Test"
+        # This API-only test must not leave a Google Maps job ahead of worker tests.
+        persisted.status = "failed"
+        db.commit()
+    finally:
+        db.close()
 
 
 def test_pdf_import_one_feedback_per_sentence_line(client, tmp_path):

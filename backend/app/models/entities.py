@@ -87,19 +87,48 @@ class DataSource(Base):
     __table_args__ = (UniqueConstraint("company_id", "kind"),)
 
 
+class GoogleMapsSync(Base):
+    __tablename__ = "google_maps_syncs"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    company_id: Mapped[int] = mapped_column(ForeignKey("companies.id", ondelete="CASCADE"), unique=True, index=True)
+    url: Mapped[str] = mapped_column(String(2000))
+    # Retained for compatibility with existing databases; current Apify runs
+    # omit maxReviews so the Actor applies its documented all-reviews default.
+    max_reviews: Mapped[int] = mapped_column(Integer, default=10_000_000)
+    enabled: Mapped[bool] = mapped_column(Boolean, default=False, index=True)
+    next_run_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), index=True)
+    last_run_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    last_status: Mapped[str] = mapped_column(String(20), default="disabled")
+    last_imported: Mapped[int] = mapped_column(Integer, default=0)
+    last_duplicates: Mapped[int] = mapped_column(Integer, default=0)
+    last_error: Mapped[str | None] = mapped_column(String(500))
+    running: Mapped[bool] = mapped_column(Boolean, default=False, index=True)
+    run_started_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    run_token: Mapped[str | None] = mapped_column(String(36))
+    run_uncertain: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    active_job_id: Mapped[int | None] = mapped_column(ForeignKey("import_jobs.id", ondelete="SET NULL"))
+    last_review_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
+
+
 class ImportJob(Base):
     __tablename__ = "import_jobs"
     id: Mapped[int] = mapped_column(primary_key=True)
     company_id: Mapped[int] = mapped_column(ForeignKey("companies.id", ondelete="CASCADE"), index=True)
     user_id: Mapped[int | None] = mapped_column(ForeignKey("users.id"))
     filename: Mapped[str] = mapped_column(String(300))
-    file_type: Mapped[str] = mapped_column(String(10))
+    file_type: Mapped[str] = mapped_column(String(50))
     status: Mapped[str] = mapped_column(String(20), default="pending")  # pending/processing/completed/failed
     total_rows: Mapped[int] = mapped_column(Integer, default=0)
     imported: Mapped[int] = mapped_column(Integer, default=0)
     duplicates: Mapped[int] = mapped_column(Integer, default=0)
     rejected: Mapped[int] = mapped_column(Integer, default=0)
     report: Mapped[dict | None] = mapped_column(JSON)
+    google_maps_sync_id: Mapped[int | None] = mapped_column(ForeignKey("google_maps_syncs.id", ondelete="SET NULL"), index=True)
+    lease_token: Mapped[str | None] = mapped_column(String(36))
+    lease_expires_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), index=True)
+    attempt_count: Mapped[int] = mapped_column(Integer, default=0, nullable=False)
+    apify_start_uncertain: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
     finished_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
 

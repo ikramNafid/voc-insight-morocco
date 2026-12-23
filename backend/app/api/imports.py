@@ -1,30 +1,41 @@
-import json
-import uuid
+﻿import json
+import logging
 from datetime import datetime, timezone
 from pathlib import Path
 
-from fastapi import APIRouter, BackgroundTasks, Depends, File, HTTPException, UploadFile
+from fastapi import APIRouter, BackgroundTasks, Depends, File, HTTPException, UploadFile, Query
 from sqlalchemy import select
-from sqlalchemy.orm import Session
+from sqlalchemy.exc import IntegrityError
 
 from app.api.deps import Ctx, get_ctx, require_role
 from app.core.config import settings
 from app.core.db import SessionLocal
 from app.data_engineering.cleaning import clean_dataframe, detect_columns
 from app.data_engineering.extractors import ExtractionError, check_magic, detect_type, extract
-from app.models import Feedback, ImportJob
+from app.models import Company, Feedback, GoogleMapsSync, ImportJob
 from app.schemas import ConfirmImportIn
 from app.services.analysis import run_analysis
 from app.services.common import audit
+from app.integrations.apify import import_google_maps as start_google_maps_import
+from app.services.google_maps_sync import retry_google_maps_job
 
 router = APIRouter(prefix="/import", tags=["import"])
+logger = logging.getLogger(__name__)
 
 
 def _job_dict(j: ImportJob, full=False) -> dict:
     d = {"id": j.id, "filename": j.filename, "type": j.file_type, "status": j.status, "total_rows": j.total_rows, "imported": j.imported, "duplicates": j.duplicates,
          "rejected": j.rejected, "created_at": j.created_at, "finished_at": j.finished_at}
     if full:
-        d["report"] = j.report
+        report = j.report or {}
+        # Keep operational diagnostics in PostgreSQL and server logs, but expose
+        # only stable, customer-safe fields from this endpoint.
+        d["report"] = {
+            key: report[key] for key in ("analysis_status", "analysis_error", "apify_start_uncertain")
+            if key in report
+        }
+        if report.get("error"):
+            d["report"]["error"] = "Impossible de récupérer vos avis pour le moment. Veuillez réessayer."
     return d
 
 
@@ -132,3 +143,95 @@ def history(ctx: Ctx = Depends(get_ctx)):
 @router.get("/{job_id}")
 def detail(job_id: int, ctx: Ctx = Depends(get_ctx)):
     return _job_dict(_get_job(ctx, job_id), full=True)
+
+
+@router.post("/google-maps", status_code=202)
+def google_maps_import(
+    url: str = Query(...),
+    language: str = "fr",
+    ctx: Ctx = Depends(require_role("analyst")),
+) -> dict:
+    """Enqueue a durable Google Maps import; the worker starts Apify."""
+    try:
+        # The first import also establishes the durable establishment connection.
+        # Keep automatic scheduling opt-in; the user can enable it after connecting.
+        sync = ctx.db.scalar(select(GoogleMapsSync).where(
+            GoogleMapsSync.company_id == ctx.company_id,
+        ).with_for_update())
+        if sync is None:
+            sync = GoogleMapsSync(company_id=ctx.company_id, url=url, enabled=False)
+            ctx.db.add(sync)
+            ctx.db.flush()
+        else:
+            sync.url = url
+        job = start_google_maps_import(ctx.db, ctx.company_id, ctx.user.id, url, language)
+        job.google_maps_sync_id = sync.id
+        ctx.db.commit()
+        return {"job": _job_dict(job, full=True)}
+    except IntegrityError as exc:
+        ctx.db.rollback()
+        raise HTTPException(status_code=409, detail="Un import Google Maps est déjà en attente ou en cours.") from exc
+    except HTTPException:
+        ctx.db.rollback()
+        raise
+    except Exception:
+        ctx.db.rollback()
+        logger.exception("Unexpected error while starting Google Maps import")
+        raise HTTPException(status_code=500, detail="Unexpected error while queuing Google Maps import") from None
+
+
+@router.post("/{job_id}/retry")
+def retry_import(job_id: int, confirm_apify_stopped: bool = Query(False), ctx: Ctx = Depends(require_role("analyst"))):
+    job = _get_job(ctx, job_id)
+    try:
+        retried = retry_google_maps_job(ctx.db, job, confirm_apify_stopped=confirm_apify_stopped)
+    except (ValueError, RuntimeError) as exc:
+        raise HTTPException(status_code=409, detail=str(exc)) from exc
+    return _job_dict(retried, full=True)
+
+
+@router.post("/{job_id}/resolve-start-rejection")
+def resolve_start_rejection(
+    job_id: int,
+    rejected_status_code: int = Query(..., ge=400, lt=500),
+    ctx: Ctx = Depends(require_role("admin")),
+):
+    """Clear uncertainty after an operator confirms Apify explicitly rejected the start request."""
+    job = _get_job(ctx, job_id)
+    report = dict(job.report or {})
+    if (job.file_type != "google_maps" or job.status != "failed" or not job.apify_start_uncertain or
+            not report.get("apify_start_intent") or report.get("apify_run_id")):
+        raise HTTPException(409, "Ce job ne correspond pas à un lancement Apify incertain sans run ID.")
+
+    ctx.db.scalar(select(Company.id).where(Company.id == ctx.company_id).with_for_update())
+    job = ctx.db.scalar(select(ImportJob).where(
+        ImportJob.id == job_id, ImportJob.company_id == ctx.company_id,
+    ).with_for_update())
+    if not job or not job.apify_start_uncertain or (job.report or {}).get("apify_run_id"):
+        raise HTTPException(409, "L’état du job a changé; vérifiez-le avant de continuer.")
+
+    job.apify_start_uncertain = False
+    report = dict(job.report or {})
+    report.pop("apify_start_uncertain", None)
+    job.report = {**report, "apify_start_rejected_status": rejected_status_code}
+    if job.google_maps_sync_id:
+        sync = ctx.db.scalar(select(GoogleMapsSync).where(
+            GoogleMapsSync.id == job.google_maps_sync_id,
+        ).with_for_update())
+        other_uncertain = ctx.db.scalar(select(ImportJob.id).where(
+            ImportJob.company_id == ctx.company_id,
+            ImportJob.file_type == "google_maps",
+            ImportJob.status == "failed",
+            ImportJob.apify_start_uncertain.is_(True),
+            ImportJob.id != job_id,
+        ).limit(1))
+        if sync and not other_uncertain:
+            sync.run_uncertain = False
+            active = ctx.db.get(ImportJob, sync.active_job_id) if sync.active_job_id else None
+            if not active or active.status not in {"pending", "processing"}:
+                sync.running = False
+                sync.run_started_at = None
+                sync.run_token = None
+    ctx.db.commit()
+    ctx.db.refresh(job)
+    return _job_dict(job, full=True)
