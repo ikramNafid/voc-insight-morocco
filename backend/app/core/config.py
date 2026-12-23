@@ -1,3 +1,4 @@
+from pydantic import Field, SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -21,6 +22,14 @@ class Settings(BaseSettings):
     SMTP_FROM: str = "no-reply@vocinsight.ma"
     FRONTEND_URL: str = "http://localhost:5173"
     DEV_EXPOSE_RESET_TOKEN: bool = True
+    # Recommandations reformulées par Gemini (désactivées par défaut ; la clé n'est jamais codée en dur ni exposée)
+    GEMINI_API_KEY: SecretStr = SecretStr("")
+    GEMINI_MODEL: str = ""
+    LLM_RECOMMENDATIONS_ENABLED: bool = False
+    LLM_SEND_EXCERPTS: bool = False
+    GEMINI_TIMEOUT_SECONDS: int = Field(20, ge=1, le=25)
+    GEMINI_MAX_RETRIES: int = Field(1, ge=0, le=2)
+    GEMINI_TEMPERATURE: float = Field(0.3, ge=0.0, le=1.0)
 
 
 settings = Settings()
