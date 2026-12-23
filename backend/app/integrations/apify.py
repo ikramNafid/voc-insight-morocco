@@ -2,20 +2,35 @@ import hashlib
 import logging
 import re
 import time
-from datetime import datetime
-from typing import Any
+from datetime import datetime, timezone
+from typing import Any, Callable
 from urllib.parse import urlsplit
 
 import httpx
 from fastapi import HTTPException
+from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.core.config import settings
-from app.models import ImportJob
+from app.models import Company, GoogleMapsSync, ImportJob
 
 APIFY_API = "https://api.apify.com/v2"
-MAX_GOOGLE_MAPS_REVIEWS = 99_999
 logger = logging.getLogger(__name__)
+
+
+def format_reviews_start_date(value: datetime | str) -> str:
+    """Format an incremental cutoff as the UTC timestamp accepted by the Actor."""
+    if isinstance(value, str):
+        try:
+            value = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        except ValueError:
+            # Apify also accepts date-only values and relative durations (e.g. "2 days").
+            return value
+    if value.tzinfo is None:
+        value = value.replace(tzinfo=timezone.utc)
+    else:
+        value = value.astimezone(timezone.utc)
+    return value.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def _unwrap_data(payload: Any) -> Any:
@@ -72,7 +87,7 @@ def _request(method: str, url: str, operation: str, **kwargs) -> httpx.Response:
             response.text[:2000],
         )
         raise HTTPException(
-            status_code=502,
+            status_code=response.status_code,
             detail=f"Apify {operation} failed with HTTP {response.status_code}",
         ) from exc
     except httpx.RequestError as exc:
@@ -91,8 +106,12 @@ def _response_json(response: httpx.Response, operation: str) -> Any:
         raise HTTPException(status_code=502, detail=f"Apify returned an invalid response during {operation}") from exc
 
 
-def _start_run(url: str, max_reviews: int, language: str = "fr") -> dict[str, Any]:
-    payload = {"startUrls": [{"url": url}], "maxReviews": max_reviews, "language": language}
+def _start_run(url: str, language: str = "fr", reviews_start_date: str | None = None) -> dict[str, Any]:
+    # Apify's official Actor schema uses its default (10,000,000) when
+    # maxReviews is omitted; its documentation says omission requests all.
+    payload = {"startUrls": [{"url": url}], "language": language, "reviewsSort": "newest"}
+    if reviews_start_date:
+        payload["reviewsStartDate"] = format_reviews_start_date(reviews_start_date)
     actor_id = settings.APIFY_ACTOR_ID.replace("/", "~")
     response = _request(
         "post",
@@ -104,38 +123,47 @@ def _start_run(url: str, max_reviews: int, language: str = "fr") -> dict[str, An
     return _unwrap_data(_response_json(response, "run start"))
 
 
-def _poll_run(run_id: str, timeout_seconds: int | None = None, poll_interval: int | None = None) -> dict[str, Any]:
+def get_run(run_id: str) -> dict[str, Any]:
+    response = _request("get", f"{APIFY_API}/actor-runs/{run_id}", "run status check", headers=_auth_headers())
+    data = _unwrap_data(_response_json(response, "run status check"))
+    if not isinstance(data, dict):
+        raise HTTPException(status_code=502, detail="Apify returned an invalid run status response")
+    return data
+
+
+def _poll_run(run_id: str, timeout_seconds: int | None = None, poll_interval: int | None = None,
+              heartbeat: Callable[[], None] | None = None) -> dict[str, Any]:
     timeout = timeout_seconds or settings.APIFY_TIMEOUT_SECONDS
     interval = poll_interval or settings.APIFY_POLL_INTERVAL_SECONDS
     deadline = time.time() + timeout
     while time.time() < deadline:
-        response = _request(
-            "get",
-            f"{APIFY_API}/actor-runs/{run_id}",
-            "run status check",
-            headers=_auth_headers(),
-        )
-        data = _unwrap_data(_response_json(response, "run status check"))
-        if not isinstance(data, dict):
-            raise HTTPException(status_code=502, detail="Apify returned an invalid run status response")
+        data = get_run(run_id)
         if data.get("status") in ("SUCCEEDED", "FAILED", "ABORTED", "TIMED-OUT", "succeeded", "failed", "cancelled"):
             return data
+        if heartbeat:
+            heartbeat()
         time.sleep(interval)
     raise HTTPException(status_code=408, detail=f"Apify run timeout after {timeout}s")
 
 
-def _fetch_dataset(dataset_id: str) -> list[dict[str, Any]]:
-    response = _request(
-        "get",
-        f"{APIFY_API}/datasets/{dataset_id}/items?format=json",
-        "dataset retrieval",
-        headers=_auth_headers(),
-    )
-    items = _response_json(response, "dataset retrieval")
-    if not isinstance(items, list) or any(not isinstance(item, dict) for item in items):
-        logger.error("Apify returned an invalid dataset structure for dataset %s", dataset_id)
-        raise HTTPException(status_code=502, detail="Apify returned an invalid dataset response")
-    return items
+def _fetch_dataset(dataset_id: str, heartbeat: Callable[[], None] | None = None) -> list[dict[str, Any]]:
+    items: list[dict[str, Any]] = []
+    offset, limit = 0, 1000
+    while True:
+        response = _request(
+            "get", f"{APIFY_API}/datasets/{dataset_id}/items?format=json&limit={limit}&offset={offset}",
+            "dataset retrieval", headers=_auth_headers(),
+        )
+        page = _response_json(response, "dataset retrieval")
+        if not isinstance(page, list) or any(not isinstance(item, dict) for item in page):
+            logger.error("Apify returned an invalid dataset structure for dataset %s", dataset_id)
+            raise HTTPException(status_code=502, detail="Apify returned an invalid dataset response")
+        items.extend(page)
+        if heartbeat:
+            heartbeat()
+        if len(page) < limit:
+            return items
+        offset += len(page)
 
 
 def _map_apify_review(item: dict[str, Any]) -> dict[str, Any]:
@@ -148,6 +176,8 @@ def _map_apify_review(item: dict[str, Any]) -> dict[str, Any]:
             raw_date = None
     if not isinstance(raw_date, datetime):
         raw_date = None
+    elif raw_date.tzinfo is None:
+        raw_date = raw_date.replace(tzinfo=timezone.utc)
     return {
         "original_text": text,
         "cleaned_text": text or None,
@@ -159,13 +189,43 @@ def _map_apify_review(item: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def import_google_maps(db: Session, company_id: int, user_id: int, url: str, max_reviews: int, language: str = "fr") -> ImportJob:
+def fetch_google_maps_reviews(url: str, language: str = "fr", run_id: str | None = None,
+                              heartbeat: Callable[[], None] | None = None) -> list[dict[str, Any]]:
+    """Run Apify synchronously for a durable worker or an explicit manual sync."""
     if not _is_valid_google_maps_url(url):
         raise HTTPException(status_code=422, detail="Invalid Google Maps URL")
-    if max_reviews <= 0:
-        raise HTTPException(status_code=422, detail="max_reviews must be positive")
-    if max_reviews > MAX_GOOGLE_MAPS_REVIEWS:
-        raise HTTPException(status_code=422, detail=f"max_reviews must not exceed {MAX_GOOGLE_MAPS_REVIEWS}")
+    if not run_id:
+        raise ValueError("An Apify run ID is required to resume a queued job")
+    run_data = _poll_run(run_id, timeout_seconds=240, heartbeat=heartbeat)
+    if str(run_data.get("status", "")).upper() != "SUCCEEDED":
+        raise HTTPException(status_code=502, detail="Google Maps import failed. Please retry later.")
+    dataset_id = run_data.get("defaultDatasetId")
+    if not dataset_id:
+        raise HTTPException(status_code=502, detail="Google Maps import returned no reviews.")
+    return _fetch_dataset(dataset_id, heartbeat=heartbeat)
+
+
+def import_google_maps(db: Session, company_id: int, user_id: int, url: str, language: str = "fr") -> ImportJob:
+    if not _is_valid_google_maps_url(url):
+        raise HTTPException(status_code=422, detail="Invalid Google Maps URL")
+
+    db.scalar(select(Company.id).where(Company.id == company_id).with_for_update())
+    uncertain_sync = db.scalar(select(GoogleMapsSync.id).where(
+        GoogleMapsSync.company_id == company_id, GoogleMapsSync.run_uncertain.is_(True),
+    ).limit(1))
+    uncertain_job = db.scalar(select(ImportJob.id).where(
+        ImportJob.company_id == company_id, ImportJob.file_type == "google_maps",
+        ImportJob.status == "failed", ImportJob.apify_start_uncertain.is_(True),
+    ).limit(1))
+    if uncertain_sync or uncertain_job:
+        raise HTTPException(status_code=409, detail="Un ancien run Apify peut encore être actif. Vérifiez son état avant tout nouvel import.")
+    active = db.scalar(select(ImportJob).where(
+        ImportJob.company_id == company_id,
+        ImportJob.file_type == "google_maps",
+        ImportJob.status.in_(("pending", "processing")),
+    ).order_by(ImportJob.id.desc()).with_for_update().limit(1))
+    if active:
+        raise HTTPException(status_code=409, detail="Un import Google Maps est déjà en attente ou en cours.")
 
     job = ImportJob(
         company_id=company_id,
@@ -173,22 +233,9 @@ def import_google_maps(db: Session, company_id: int, user_id: int, url: str, max
         filename=url[:300],
         file_type="google_maps",
         status="pending",
-        total_rows=max_reviews,
-        report={"apify_url": url, "apify_max_reviews": max_reviews, "apify_language": language},
+        total_rows=0,
+        report={"apify_url": url, "apify_language": language, "queue_kind": "manual"},
     )
     db.add(job)
     db.flush()
-    try:
-        run_data = _start_run(url, max_reviews, language)
-        run_id = run_data.get("id")
-        if not run_id:
-            raise HTTPException(status_code=502, detail="Apify did not return a run ID")
-        job.report = {**(job.report or {}), "apify_run_id": run_id}
-    except HTTPException:
-        db.rollback()
-        raise
-    except Exception as exc:
-        db.rollback()
-        logger.exception("Unexpected error while creating the Apify import job")
-        raise HTTPException(status_code=502, detail="Unexpected error while starting the Apify import") from exc
     return job
