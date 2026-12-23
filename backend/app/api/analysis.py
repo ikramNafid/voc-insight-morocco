@@ -8,9 +8,9 @@ from app.nlp.model_loader.loader import registry
 from app.nlp.preprocessing.text_normalizer import preprocess
 from app.schemas import RunAnalysisIn
 from app.services import stats
+from app.services import recommendation_generation as reco_generation
 from app.services.analysis import company_aspect_config, run_analysis
 from pydantic import BaseModel
-from sqlalchemy import func
 
 router = APIRouter(tags=["analysis"])
 
@@ -92,15 +92,17 @@ def models(ctx: Ctx = Depends(get_ctx)):
 
 @router.get("/recommendations")
 def recommendations(ctx: Ctx = Depends(get_ctx), history: bool = False):
-    q = select(Recommendation).where(Recommendation.company_id == ctx.company_id)
-    if not history:
-        last = ctx.db.scalar(select(func.max(Recommendation.run_id)).where(Recommendation.company_id == ctx.company_id))
-        q = q.where(Recommendation.run_id == last) if last else q
-    rows = ctx.db.scalars(q.order_by(Recommendation.created_at.desc(), Recommendation.id)).all()
+    # Vue courante : run de la dernière analyse terminée (status "completed") ; s'il contient des générations Gemini,
+    # uniquement la plus récente (sinon les règles). Sans analyse terminée : lignes sans run_id uniquement.
+    # history=true : inchangé (toutes les lignes, anciennes générations comprises).
+    if history:
+        q = select(Recommendation).where(Recommendation.company_id == ctx.company_id)
+        rows = ctx.db.scalars(q.order_by(Recommendation.created_at.desc(), Recommendation.id)).all()
+    else:
+        rows, _ = reco_generation.select_current_view(ctx.db, ctx.company_id)
     order = {"high": 0, "medium": 1, "low": 2}
     rows = sorted(rows, key=lambda r: (-(r.created_at.timestamp() if history else 0), order.get(r.priority, 3)))
-    return [{"id": r.id, "aspect": r.aspect, "kind": r.kind, "problem": r.problem, "evidence": r.evidence, "priority": r.priority, "action": r.action,
-             "period_start": r.period_start, "period_end": r.period_end, "created_at": r.created_at, "run_id": r.run_id} for r in rows]
+    return [reco_generation.serialize(r) for r in rows]
 
 
 @router.get("/history")

@@ -9,6 +9,8 @@ os.environ["UPLOAD_DIR"] = f"{_tmp}/uploads"
 os.environ["SECRET_KEY"] = "test-secret"
 os.environ["SUPERADMIN_EMAIL"] = "admin@test.ma"
 os.environ["SUPERADMIN_PASSWORD"] = "AdminPass123"
+os.environ["LLM_RECOMMENDATIONS_ENABLED"] = "false"
+os.environ["GEMINI_API_KEY"] = ""
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import pytest

@@ -5,6 +5,7 @@ from fastapi import APIRouter, FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.api import admin, analysis, auth, companies, connectors, dashboard, feedbacks, imports, google_maps_sync
+from app.api import recommendations as recommendations_api
 from app.core.config import settings
 from app.core.db import Base, SessionLocal, engine
 from app.services.common import ensure_superadmin, seed_reference_data, sync_model_versions
@@ -31,7 +32,7 @@ app = FastAPI(title="VoC Insight Morocco API", version="1.0.0", lifespan=lifespa
 app.add_middleware(CORSMiddleware, allow_origins=[o.strip() for o in settings.CORS_ORIGINS.split(",")], allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
 
 api = APIRouter(prefix="/api/v1")
-for r in (auth.router, companies.router, imports.router, feedbacks.router, dashboard.router, analysis.router, connectors.router, google_maps_sync.router, admin.router):
+for r in (auth.router, companies.router, imports.router, feedbacks.router, dashboard.router, analysis.router, connectors.router, google_maps_sync.router, admin.router, recommendations_api.router):
     api.include_router(r)
 app.include_router(api)
 

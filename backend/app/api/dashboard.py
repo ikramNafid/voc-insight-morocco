@@ -6,6 +6,7 @@ from sqlalchemy.orm import Session
 
 from app.api.deps import Ctx, get_ctx
 from app.models import AnalysisHistory, Feedback, Topic
+from app.services import spikes as spike_service
 from app.services import stats
 
 router = APIRouter(prefix="/dashboard", tags=["dashboard"])
@@ -63,6 +64,12 @@ def sources(ctx: Ctx = Depends(get_ctx), start: datetime | None = None, end: dat
 @router.get("/alerts")
 def alerts(ctx: Ctx = Depends(get_ctx)):
     return stats.alerts(ctx.db, ctx.company_id)
+
+
+@router.get("/spikes")
+def spikes(ctx: Ctx = Depends(get_ctx), days: int = Query(90, ge=7, le=365), granularity: str = Query("day", pattern="^(day|week)$")):
+    """Pics d'insatisfaction (taux de négatifs vs référence de 28 jours). L'entreprise vient toujours du contexte authentifié."""
+    return spike_service.spike_report(ctx.db, ctx.company_id, days, granularity)
 
 
 @router.get("/topics")
