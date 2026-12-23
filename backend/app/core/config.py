@@ -6,6 +6,7 @@ class Settings(BaseSettings):
 
     DATABASE_URL: str = "postgresql+psycopg2://voc:voc@localhost:5432/voc"
     SECRET_KEY: str = "change-me-in-production"
+    CREDENTIALS_ENCRYPTION_KEY: str = ""
     ACCESS_TOKEN_MINUTES: int = 60 * 12
     RESET_TOKEN_MINUTES: int = 30
     CORS_ORIGINS: str = "http://localhost:5173"
