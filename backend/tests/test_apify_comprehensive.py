@@ -112,6 +112,11 @@ def test_reviews_start_date_preserves_apify_relative_duration():
 
 def test_dataset_retrieval_paginates_using_offset(monkeypatch):
     requests = []
+    monkeypatch.setattr(
+    apify,
+    "_auth_headers",
+    lambda: {"Authorization": "Bearer test-token"}
+)
     class FakeResponse:
         def __init__(self, page):
             self.page = page
