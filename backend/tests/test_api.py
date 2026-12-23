@@ -1,6 +1,7 @@
 from conftest import import_sample, register
 from app.api import imports as imports_api
 from app.core.config import settings
+from app.core.db import SessionLocal
 from app.models import ImportJob
 
 
@@ -154,43 +155,50 @@ def test_google_maps_connector_uses_apify_configuration_without_exposing_token(c
     assert client.post("/api/v1/connectors/google_maps/sync", headers=headers).status_code == 501
 
 
-def test_google_maps_import_route_schedules_existing_worker_and_tracks_job(client, monkeypatch):
+def test_google_maps_import_route_persists_job_without_starting_apify(client, monkeypatch):
     assert ImportJob.__table__.c.file_type.type.length == 50
     headers = register(client, "ApifyImport", "apify-import@test.ma")
-    scheduled = []
-
-    def fake_start(db, company_id, user_id, url, max_reviews, language):
+    def fake_start(db, company_id, user_id, url, language):
         job = ImportJob(
             company_id=company_id,
             user_id=user_id,
             filename=url[:300],
             file_type="google_maps",
             status="pending",
-            total_rows=max_reviews,
-            report={"apify_run_id": "mock-run-id"},
+            total_rows=0,
+            report={"queue_kind": "manual", "apify_url": url, "apify_language": language},
         )
         db.add(job)
         db.flush()
         return job
 
     monkeypatch.setattr(imports_api, "start_google_maps_import", fake_start)
-    monkeypatch.setattr(imports_api, "_process_google_maps_job", lambda job_id: scheduled.append(job_id))
 
     response = client.post(
         "/api/v1/import/google-maps",
-        params={"url": "https://www.google.com/maps/place/Test", "max_reviews": 99_999},
+        params={"url": "https://www.google.com/maps/place/Test"},
         headers=headers,
     )
 
-    assert response.status_code == 200
+    assert response.status_code == 202
     job_id = response.json()["job"]["id"]
-    assert response.json()["job"]["total_rows"] == 99_999
-    assert scheduled == [job_id]
+    assert response.json()["job"]["total_rows"] == 0
+    assert "queue_kind" not in response.text
     detail = client.get(f"/api/v1/import/{job_id}", headers=headers)
     assert detail.status_code == 200
     assert detail.json()["status"] == "pending"
     assert detail.json()["type"] == "google_maps"
-    assert detail.json()["report"]["apify_run_id"] == "mock-run-id"
+    assert "queue_kind" not in detail.json()["report"]
+    db = SessionLocal()
+    try:
+        persisted = db.get(ImportJob, job_id)
+        assert persisted.report["queue_kind"] == "manual"
+        assert persisted.report["apify_url"] == "https://www.google.com/maps/place/Test"
+        # This API-only test must not leave a Google Maps job ahead of worker tests.
+        persisted.status = "failed"
+        db.commit()
+    finally:
+        db.close()
 
 
 def test_pdf_import_one_feedback_per_sentence_line(client, tmp_path):
