@@ -22,11 +22,5 @@ class Settings(BaseSettings):
     FRONTEND_URL: str = "http://localhost:5173"
     DEV_EXPOSE_RESET_TOKEN: bool = True
 
-    # Apify
-    APIFY_API_TOKEN: str = ""
-    APIFY_ACTOR_ID: str = "compass~google-maps-reviews-scraper"
-    APIFY_TIMEOUT_SECONDS: int = 300
-    APIFY_POLL_INTERVAL_SECONDS: int = 5
-
 
 settings = Settings()

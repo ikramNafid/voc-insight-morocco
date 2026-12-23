@@ -11,22 +11,13 @@ router = APIRouter(prefix="/connectors", tags=["connectors"])
 
 def _view(kind: str, ds: DataSource | None) -> dict:
     s = SPECS[kind]
-    credentials_configured = configured(kind)
-    if kind == "google_maps":
-        status = "ready" if credentials_configured else "not_configured"
-        note = (
-            "APIFY_API_TOKEN est configuré. L'import à la demande est disponible ; la synchronisation automatique n'est pas implémentée."
-            if credentials_configured
-            else "APIFY_API_TOKEN n'est pas configuré côté serveur."
-        )
-    else:
-        status = ds.status if ds else "not_connected"
-        if not credentials_configured:
-            status = "not_configured"
-        note = "Aucune connexion active : les identifiants de l'application ne sont pas configurés côté serveur." if not credentials_configured else "OAuth/synchronisation à brancher (voir docs/CONNECTORS.md)."
+    status = ds.status if ds else "not_connected"
+    if not configured(kind):
+        status = "not_configured"
     return {"kind": kind, "label": s.label, "status": status, "scopes": s.scopes, "required_env": s.env_vars, "docs": s.docs, "credentials_configured": configured(kind),
             "last_sync_at": ds.last_sync_at if ds else None, "sync_implemented": s.sync_implemented,
-            "note": note}
+            "note": "Aucune connexion active : les identifiants de l'application ne sont pas configurés côté serveur." if not configured(kind) else
+                    "OAuth/synchronisation à brancher (voir docs/CONNECTORS.md)."}
 
 
 @router.get("")

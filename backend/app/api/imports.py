@@ -1,10 +1,11 @@
-﻿import json
-import logging
+import json
+import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
-from fastapi import APIRouter, BackgroundTasks, Depends, File, HTTPException, UploadFile, Query
+from fastapi import APIRouter, BackgroundTasks, Depends, File, HTTPException, UploadFile
 from sqlalchemy import select
+from sqlalchemy.orm import Session
 
 from app.api.deps import Ctx, get_ctx, require_role
 from app.core.config import settings
@@ -15,16 +16,8 @@ from app.models import Feedback, ImportJob
 from app.schemas import ConfirmImportIn
 from app.services.analysis import run_analysis
 from app.services.common import audit
-from app.integrations.apify import (
-    MAX_GOOGLE_MAPS_REVIEWS,
-    _fetch_dataset,
-    _map_apify_review,
-    _poll_run,
-    import_google_maps as start_google_maps_import,
-)
 
 router = APIRouter(prefix="/import", tags=["import"])
-logger = logging.getLogger(__name__)
 
 
 def _job_dict(j: ImportJob, full=False) -> dict:
@@ -139,101 +132,3 @@ def history(ctx: Ctx = Depends(get_ctx)):
 @router.get("/{job_id}")
 def detail(job_id: int, ctx: Ctx = Depends(get_ctx)):
     return _job_dict(_get_job(ctx, job_id), full=True)
-
-
-@router.post("/google-maps")
-def google_maps_import(
-    bg: BackgroundTasks,
-    url: str = Query(...),
-    max_reviews: int = Query(..., gt=0, le=MAX_GOOGLE_MAPS_REVIEWS),
-    language: str = "fr",
-    ctx: Ctx = Depends(require_role("analyst")),
-) -> dict:
-    """Lancer un import d'avis Google Maps via Apify.
-    Le processus est asynchrone : le run Apify démarre en arrière-plan.
-    """
-    try:
-        job = start_google_maps_import(ctx.db, ctx.company_id, ctx.user.id, url, max_reviews, language)
-        ctx.db.commit()
-        # On schedule la tâche de fond pour suivre et ingérer les résultats
-        bg.add_task(_process_google_maps_job, job.id)
-        return {"job": {"id": job.id, "status": job.status, "total_rows": job.total_rows, "imported": job.imported, "duplicates": job.duplicates, "report": job.report}}
-    except HTTPException:
-        ctx.db.rollback()
-        raise
-    except Exception:
-        ctx.db.rollback()
-        logger.exception("Unexpected error while starting Google Maps import")
-        raise HTTPException(status_code=500, detail="Unexpected error while starting Google Maps import") from None
-
-
-def _process_google_maps_job(job_id: int):
-    """Arrière-plan : suivre le run Apify et ingérer les avis dans PostgreSQL."""
-    db = SessionLocal()
-    try:
-        job = db.get(ImportJob, job_id)
-        if not job:
-            return
-        job.status = "processing"
-        db.commit()
-        # Poller le run Apify
-        run_data = _poll_run(job.report["apify_run_id"])
-        if str(run_data.get("status", "")).upper() != "SUCCEEDED":
-            job.status = "failed"
-            job.finished_at = datetime.now(timezone.utc)
-            job.report = {**(job.report or {}), "error": f"Apify run failed: {run_data.get('error', 'unknown')}"}
-            db.commit()
-            return
-        # Récupérer le dataset id
-        dataset_id = run_data.get("defaultDatasetId")
-        if not dataset_id:
-            job.status = "failed"
-            job.finished_at = datetime.now(timezone.utc)
-            job.report = {**(job.report or {}), "error": "No dataset returned from Apify"}
-            db.commit()
-            return
-        items = _fetch_dataset(dataset_id)
-        # Insérer les avis
-        from sqlalchemy import select
-        existing_hashes = set(db.scalars(select(Feedback.text_hash).where(Feedback.company_id == job.company_id)))
-        imported = dup = 0
-        for item in items:
-            mapped = _map_apify_review(item)
-            if mapped["text_hash"] in existing_hashes:
-                dup += 1
-                continue
-            existing_hashes.add(mapped["text_hash"])
-            db.add(Feedback(company_id=job.company_id, import_job_id=job.id, status="pending", **mapped))
-            imported += 1
-        job.imported = imported
-        job.duplicates = dup
-        job.total_rows = len(items)
-        job.status = "completed"
-        job.finished_at = datetime.now(timezone.utc)
-        audit(db, "import.google_maps_completed", job.user_id, job.company_id, {"job_id": job.id, "imported": imported})
-        db.commit()
-        # Déclencher le pipeline NLP si des nouveaux avis ont été importés
-        if imported:
-            try:
-                analysis = run_analysis(db, job.company_id, job.user_id)
-                if analysis.status == "failed":
-                    job.report = {**(job.report or {}), "analysis_error": analysis.error or "Analysis failed"}
-                    db.commit()
-            except Exception as analysis_error:
-                db.rollback()
-                job = db.get(ImportJob, job_id)
-                if job:
-                    job.report = {**(job.report or {}), "analysis_error": f"{type(analysis_error).__name__}: {str(analysis_error)[:500]}"}
-                    db.commit()
-    except Exception as e:
-        db.rollback()
-        job = db.get(ImportJob, job_id)
-        if job:
-            # Once ingestion has committed, an NLP failure must not mark the import as failed.
-            if job.status != "completed":
-                job.status = "failed"
-                job.finished_at = datetime.now(timezone.utc)
-            job.report = {**(job.report or {}), "error": f"{type(e).__name__}: {str(e)[:500]}"}
-            db.commit()
-    finally:
-        db.close()

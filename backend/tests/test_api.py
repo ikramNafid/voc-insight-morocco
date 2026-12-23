@@ -1,7 +1,4 @@
 from conftest import import_sample, register
-from app.api import imports as imports_api
-from app.core.config import settings
-from app.models import ImportJob
 
 
 def test_health(client):
@@ -129,68 +126,12 @@ def test_admin_space(client):
     assert logs["total"] >= 1
 
 
-def test_connectors_never_simulate(client, monkeypatch):
-    monkeypatch.setattr(settings, "APIFY_API_TOKEN", "")
+def test_connectors_never_simulate(client):
     h = register(client, "Conn", "c@conn.ma")
     cs = client.get("/api/v1/connectors", headers=h).json()
     assert {c["kind"] for c in cs} == {"google_maps", "facebook", "instagram", "tiktok"}
     assert all(c["status"] == "not_configured" for c in cs)
     assert client.post("/api/v1/connectors/facebook/sync", headers=h).status_code == 409
-
-
-def test_google_maps_connector_uses_apify_configuration_without_exposing_token(client, monkeypatch):
-    token = "test-apify-token-never-return-this"
-    monkeypatch.setattr(settings, "APIFY_API_TOKEN", token)
-    headers = register(client, "ApifyConn", "apify-connector@test.ma")
-
-    response = client.get("/api/v1/connectors", headers=headers)
-
-    assert response.status_code == 200
-    connector = next(item for item in response.json() if item["kind"] == "google_maps")
-    assert connector["credentials_configured"] is True
-    assert connector["status"] == "ready"
-    assert connector["sync_implemented"] is False
-    assert token not in response.text
-    assert client.post("/api/v1/connectors/google_maps/sync", headers=headers).status_code == 501
-
-
-def test_google_maps_import_route_schedules_existing_worker_and_tracks_job(client, monkeypatch):
-    assert ImportJob.__table__.c.file_type.type.length == 50
-    headers = register(client, "ApifyImport", "apify-import@test.ma")
-    scheduled = []
-
-    def fake_start(db, company_id, user_id, url, max_reviews, language):
-        job = ImportJob(
-            company_id=company_id,
-            user_id=user_id,
-            filename=url[:300],
-            file_type="google_maps",
-            status="pending",
-            total_rows=max_reviews,
-            report={"apify_run_id": "mock-run-id"},
-        )
-        db.add(job)
-        db.flush()
-        return job
-
-    monkeypatch.setattr(imports_api, "start_google_maps_import", fake_start)
-    monkeypatch.setattr(imports_api, "_process_google_maps_job", lambda job_id: scheduled.append(job_id))
-
-    response = client.post(
-        "/api/v1/import/google-maps",
-        params={"url": "https://www.google.com/maps/place/Test", "max_reviews": 99_999},
-        headers=headers,
-    )
-
-    assert response.status_code == 200
-    job_id = response.json()["job"]["id"]
-    assert response.json()["job"]["total_rows"] == 99_999
-    assert scheduled == [job_id]
-    detail = client.get(f"/api/v1/import/{job_id}", headers=headers)
-    assert detail.status_code == 200
-    assert detail.json()["status"] == "pending"
-    assert detail.json()["type"] == "google_maps"
-    assert detail.json()["report"]["apify_run_id"] == "mock-run-id"
 
 
 def test_pdf_import_one_feedback_per_sentence_line(client, tmp_path):
