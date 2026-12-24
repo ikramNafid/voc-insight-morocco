@@ -623,12 +623,7 @@ export default function Dashboard() {
 
                     <span>
                       {!e || e.trend === "insufficient_data" ? (
-                        <span
-                          className="text-xs text-slate-400"
-                          title="Pas assez de mentions sur chaque moitié de période"
-                        >
-                          Données insuffisantes
-                        </span>
+                        <span className="text-slate-400">—</span>
                       ) : e.trend === "improving" ? (
                         <Badge tone="positive">
                           <ArrowUpRight className="h-3 w-3" />+{e.delta}

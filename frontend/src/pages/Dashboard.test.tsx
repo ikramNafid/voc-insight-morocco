@@ -52,6 +52,14 @@ const DATA: Record<string, unknown> = {
       trend: "insufficient_data",
       mentions: 15,
     },
+    {
+      aspect: "Expérience utilisateur",
+      previous_score: null,
+      current_score: null,
+      delta: null,
+      trend: "insufficient_data",
+      mentions: 10,
+    },
   ],
   "/dashboard/languages": [
     { language: "french", count: 40 },
@@ -113,10 +121,17 @@ describe("Dashboard", () => {
     expect(screen.getByText(/colonne/)).toBeInTheDocument();
   });
 
-  it("n'affiche pas de faux « Données insuffisantes » : la tendance indisponible est un tiret", async () => {
+  it("affiche un tiret lorsque la tendance est indisponible", async () => {
     wrap();
+
     await screen.findByText("Satisfaction globale");
-    expect(screen.queryByText("Données insuffisantes")).not.toBeInTheDocument();
+
+    const rows = screen.getAllByText("Livraison");
+    expect(rows.length).toBeGreaterThan(0);
+
+    const insufficientMessages = screen.queryAllByText("Données insuffisantes");
+
+    expect(insufficientMessages).toHaveLength(0);
   });
 
   it("propose le filtre de période et change la requête", async () => {
